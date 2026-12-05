@@ -1,12 +1,12 @@
 {
- "versionCode": 31,
- "versionName": "2.16",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.16/VoiceRouterTTS-2.16.apk",
- "sha256": "ef5534a578cabd335be84493625ec7c8b2e537fc571e92318850612b7d74b220",
+ "versionCode": 32,
+ "versionName": "2.17",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.17/VoiceRouterTTS-2.17.apk",
+ "sha256": "3ccbcef8673a2d44357fb98dad8edf861b94979edf69efec2122961b19a17876",
  "sizeBytes": 143648,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Settings restructure: own Log tab, real headings, every option with a short description. New Check for updates now button with a spoken result. Updates download on any network and open the install dialog automatically. Download progress is announced to TalkBack. Manual checks always see the freshest release. If update notifications are off, the app offers the update when you open it.",
- "changelogHi": "सेटिंग्स में सुधार: अलग Log टैब, असली हेडिंग, हर विकल्प के नीचे छोटा विवरण। नया Check for updates now बटन जो नतीजा बोलकर बताता है। अपडेट अब किसी भी नेटवर्क पर डाउनलोड होता है और इंस्टॉल डायलॉग अपने आप खुलता है। डाउनलोड प्रगति TalkBack सुनाता है। मैन्युअल जांच हमेशा नवीनतम रिलीज़ देखती है। अपडेट नोटिफिकेशन बंद हों तो भी ऐप खोलते ही अपडेट दिखेगा।",
+ "changelogEn": "No functional changes. This build is identical to 2.16 except the version number. It exists so the in-app update itself can be tested end to end, without Telegram.",
+ "changelogHi": "कोई बदलाव नहीं। यह बिल्ड 2.16 जैसा ही है, सिर्फ वर्ज़न नंबर बढ़ा है, ताकि ऐप के अंदर से अपडेट की पूरी जांच हो सके।",
  "publishedAt": "2026-12-05"
 }

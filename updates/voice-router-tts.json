@@ -1,12 +1,12 @@
 {
-  "versionCode": 28,
-  "versionName": "2.13",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v2.13/VoiceRouterTTS-2.13.apk",
-  "sha256": "f8d966ca5723e43c3b401dd69ae255d58d0aac2ef6d3a657383203bace0684d4",
-  "sizeBytes": 142548,
-  "minVersionCode": 1,
-  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
-  "changelogEn": "App updates: the app now finds new versions itself, downloads them after your approval and installs them through Android's own confirm box. Internet is used only for update checks. The About section has a Check for updates row and the setup has an Allow app updates step.",
-  "changelogHi": "ऐप अपडेट: ऐप अब नए वर्शन खुद ढूँढता है, आपकी इजाज़त के बाद डाउनलोड करता है और Android के अपने कन्फ़र्म बॉक्स से इंस्टॉल होता है। इंटरनेट सिर्फ़ अपडेट जाँच के लिए चलता है। About में Check for updates और सेटअप में Allow app updates जोड़ा गया है।",
-  "publishedAt": "2026-12-05"
+ "versionCode": 29,
+ "versionName": "2.14",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v2.14/VoiceRouterTTS-2.14.apk",
+ "sha256": "29026c5fc4e857be0124964de0b61fa5b1e0d98407e00c16b4ebdaa6461b9802",
+ "sizeBytes": 143252,
+ "minVersionCode": 1,
+ "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
+ "changelogEn": "Fix: speech bypass could switch itself off and stay off for the whole Bluetooth session, so speech followed media volume to the Bluetooth speaker. It now recovers on its own (after 1, 5 then 15 minutes, or on any sound-device change), and the support log shows exactly why bypass paused.",
+ "changelogHi": "सुधार: स्पीच बायपास कभी-कभी पूरे ब्लूटूथ सेशन के लिए बंद हो जाता था, जिससे आवाज़ मीडिया वॉल्यूम पर ब्लूटूथ स्पीकर से आती थी। अब यह अपने आप ठीक हो जाता है (1, 5 फिर 15 मिनट बाद, या साउंड डिवाइस बदलते ही), और सपोर्ट लॉग साफ बताता है कि बायपास क्यों रुका था।",
+ "publishedAt": "2026-12-05"
 }

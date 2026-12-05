@@ -1,12 +1,12 @@
 {
- "versionCode": 33,
- "versionName": "2.18",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.18/VoiceRouterTTS-2.18.apk",
- "sha256": "0df1446f8107e26a292598ca7dc9e2ddc062eeef87761ff58b96ce236803f3e0",
- "sizeBytes": 145704,
+ "versionCode": 34,
+ "versionName": "2.19",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.19/VoiceRouterTTS-2.19.apk",
+ "sha256": "78a8082fbde1a1eeffb7cd72dbe7aa5563833df650ac928f65758038bdf57625",
+ "sizeBytes": 146892,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "New log that helps find why speech can go silent on Android 17: for every speech request it records whether the keep-alive service was running, the app state, and the screen state. The service now starts or retries at every speech request while keep-alive or bypass is on. Every start, stop and refusal is in the Log tab, no computer needed. After each bypass speech the app also logs whether Android listed its playback as active.",
- "changelogHi": "नया लॉग जो बताएगा कि Android 17 पर आवाज़ क्यों रुकती है: हर बोलने के अनुरोध पर keep-alive सेवा चल रही थी या नहीं, यह दर्ज होता है। keep-alive या bypass चालू होने पर सेवा अब हर अनुरोध पर फिर से शुरू होती है। हर शुरू, बंद और अस्वीकृति Log टैब में दिखेगी।",
+ "changelogEn": "English text is recognized more reliably: short English like ad copy and single letters no longer get read in a wrong language. Gujarati, Hindi, Marathi, Nepali and mixed sentences keep their correct languages, as before. The support log now records which language was detected for each request, and shows the language settings, so future language problems can be diagnosed from the log.",
+ "changelogHi": "English text अब और सही पहचाना जाता है: छोटा English (जैसे विज्ञापन या अकेले अक्षर) अब गलत भाषा में नहीं बोला जाएगा। Gujarati, Hindi, Marathi, Nepali और मिले-जुले वाक्य पहले की तरह सही भाषा में रहेंगे। सपोर्ट लॉग अब हर अनुरोध पर पहचानी गई भाषा और भाषा सेटिंग दिखाता है, ताकि आगे भाषा की कोई दिक्कत लॉग से पता चल सके।",
  "publishedAt": "2026-12-05"
 }

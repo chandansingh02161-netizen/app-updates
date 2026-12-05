@@ -1,12 +1,12 @@
 {
- "versionCode": 34,
- "versionName": "2.19",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.19/VoiceRouterTTS-2.19.apk",
- "sha256": "78a8082fbde1a1eeffb7cd72dbe7aa5563833df650ac928f65758038bdf57625",
- "sizeBytes": 146892,
+ "versionCode": 35,
+ "versionName": "2.20",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.20/VoiceRouterTTS-2.20.apk",
+ "sha256": "d4439ccc126bf95780c5a75040f85da86208c264d04d1dd1f0795ff061ef1247",
+ "sizeBytes": 147924,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "English text is recognized more reliably: short English like ad copy and single letters no longer get read in a wrong language. Gujarati, Hindi, Marathi, Nepali and mixed sentences keep their correct languages, as before. The support log now records which language was detected for each request, and shows the language settings, so future language problems can be diagnosed from the log.",
- "changelogHi": "English text अब और सही पहचाना जाता है: छोटा English (जैसे विज्ञापन या अकेले अक्षर) अब गलत भाषा में नहीं बोला जाएगा। Gujarati, Hindi, Marathi, Nepali और मिले-जुले वाक्य पहले की तरह सही भाषा में रहेंगे। सपोर्ट लॉग अब हर अनुरोध पर पहचानी गई भाषा और भाषा सेटिंग दिखाता है, ताकि आगे भाषा की कोई दिक्कत लॉग से पता चल सके।",
+ "changelogEn": "The Log tab now checks whether the system lists our speech as active WHILE it is playing, not seconds after it ended. Every spoken item records how many frames the speaker really played (head moved X of Y frames), so silent speech leaves a clear trace. Every speech request gets an id, and the log shows which engine the system sends speech to (this app or another), plus the accessibility volume. When the log runs full, a visible marker says older lines were dropped.",
+ "changelogHi": "Log टैब अब जांचता है कि आवाज़ चलते समय system हमारी आवाज़ को active दिखाता है या नहीं, पहले की तरह खत्म होने के बाद नहीं। हर बोली गई लाइन के साथ लिखा जाता है कि स्पीकर ने कितने frames सच में चलाए (head moved X of Y frames), ताकि खामोश आवाज़ का साफ सबूत मिले। हर speech request को एक id मिलती है, और लॉग दिखाता है कि system आवाज़ किस engine को भेजता है (यह ऐप या कोई और), साथ में accessibility volume भी। लॉग भर जाने पर एक साफ निशान बताता है कि पुरानी lines हटाई गईं।",
  "publishedAt": "2026-12-05"
 }

@@ -1,12 +1,12 @@
 {
- "versionCode": 32,
- "versionName": "2.17",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.17/VoiceRouterTTS-2.17.apk",
- "sha256": "3ccbcef8673a2d44357fb98dad8edf861b94979edf69efec2122961b19a17876",
- "sizeBytes": 143648,
+ "versionCode": 33,
+ "versionName": "2.18",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.18/VoiceRouterTTS-2.18.apk",
+ "sha256": "0df1446f8107e26a292598ca7dc9e2ddc062eeef87761ff58b96ce236803f3e0",
+ "sizeBytes": 145704,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "No functional changes. This build is identical to 2.16 except the version number. It exists so the in-app update itself can be tested end to end, without Telegram.",
- "changelogHi": "कोई बदलाव नहीं। यह बिल्ड 2.16 जैसा ही है, सिर्फ वर्ज़न नंबर बढ़ा है, ताकि ऐप के अंदर से अपडेट की पूरी जांच हो सके।",
+ "changelogEn": "New log that helps find why speech can go silent on Android 17: for every speech request it records whether the keep-alive service was running, the app state, and the screen state. The service now starts or retries at every speech request while keep-alive or bypass is on. Every start, stop and refusal is in the Log tab, no computer needed. After each bypass speech the app also logs whether Android listed its playback as active.",
+ "changelogHi": "नया लॉग जो बताएगा कि Android 17 पर आवाज़ क्यों रुकती है: हर बोलने के अनुरोध पर keep-alive सेवा चल रही थी या नहीं, यह दर्ज होता है। keep-alive या bypass चालू होने पर सेवा अब हर अनुरोध पर फिर से शुरू होती है। हर शुरू, बंद और अस्वीकृति Log टैब में दिखेगी।",
  "publishedAt": "2026-12-05"
 }

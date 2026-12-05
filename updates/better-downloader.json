@@ -1,0 +1,12 @@
+{
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.9/BetterDownloader-1.9-arm64.apk",
+  "sha256": "3c7d3572bf76401d751d869a00575488b4c2d9289ae9d324301dd2180dae3184",
+  "sizeBytes": 33662351,
+  "minVersionCode": 1,
+  "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
+  "changelogEn": "App updates: the app now finds new versions itself, downloads them after your approval and installs them through Android's own confirm box. Checks run at most twice a day, only when you open the app. The Settings screen has a Check for updates row and the setup has an App updates step.",
+  "changelogHi": "ऐप अपडेट: ऐप अब नए वर्शन खुद ढूँढता है, आपकी इजाज़त के बाद डाउनलोड करता है और Android के अपने कन्फ़र्म बॉक्स से इंस्टॉल होता है। जाँच दिन में ज़्यादा से ज़्यादा दो बार, सिर्फ़ ऐप खोलने पर चलती है। Settings में Check for updates और सेटअप में App updates जोड़ा गया है।",
+  "publishedAt": "2026-12-05"
+}

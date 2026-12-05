@@ -1,12 +1,12 @@
 {
- "versionCode": 29,
- "versionName": "2.14",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v2.14/VoiceRouterTTS-2.14.apk",
- "sha256": "29026c5fc4e857be0124964de0b61fa5b1e0d98407e00c16b4ebdaa6461b9802",
- "sizeBytes": 143252,
+ "versionCode": 31,
+ "versionName": "2.16",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v2.16/VoiceRouterTTS-2.16.apk",
+ "sha256": "ef5534a578cabd335be84493625ec7c8b2e537fc571e92318850612b7d74b220",
+ "sizeBytes": 143648,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Fix: speech bypass could switch itself off and stay off for the whole Bluetooth session, so speech followed media volume to the Bluetooth speaker. It now recovers on its own (after 1, 5 then 15 minutes, or on any sound-device change), and the support log shows exactly why bypass paused.",
- "changelogHi": "सुधार: स्पीच बायपास कभी-कभी पूरे ब्लूटूथ सेशन के लिए बंद हो जाता था, जिससे आवाज़ मीडिया वॉल्यूम पर ब्लूटूथ स्पीकर से आती थी। अब यह अपने आप ठीक हो जाता है (1, 5 फिर 15 मिनट बाद, या साउंड डिवाइस बदलते ही), और सपोर्ट लॉग साफ बताता है कि बायपास क्यों रुका था।",
+ "changelogEn": "Settings restructure: own Log tab, real headings, every option with a short description. New Check for updates now button with a spoken result. Updates download on any network and open the install dialog automatically. Download progress is announced to TalkBack. Manual checks always see the freshest release. If update notifications are off, the app offers the update when you open it.",
+ "changelogHi": "सेटिंग्स में सुधार: अलग Log टैब, असली हेडिंग, हर विकल्प के नीचे छोटा विवरण। नया Check for updates now बटन जो नतीजा बोलकर बताता है। अपडेट अब किसी भी नेटवर्क पर डाउनलोड होता है और इंस्टॉल डायलॉग अपने आप खुलता है। डाउनलोड प्रगति TalkBack सुनाता है। मैन्युअल जांच हमेशा नवीनतम रिलीज़ देखती है। अपडेट नोटिफिकेशन बंद हों तो भी ऐप खोलते ही अपडेट दिखेगा।",
  "publishedAt": "2026-12-05"
 }

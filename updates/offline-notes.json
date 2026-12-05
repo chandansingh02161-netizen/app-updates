@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.1/OfflineNotes-v1.1.apk",
-  "sha256": "ec02e4fd3b3a08669684224bf4296248a9ef1d5cf89e2694f0c648b3cefa489b",
-  "sizeBytes": 139027,
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.3/OfflineNotes-v1.3.apk",
+  "sha256": "096f6c8677f212c67b622efdef2ddd33ff2de68a10028ced7a2129693a131e2a",
+  "sizeBytes": 137171,
   "minVersionCode": 1,
   "certSha256": "928049a5d427f01968e8c45942dd0253cb42c49738ca9464ce200e9f99dccabf",
-  "changelogEn": "App updates: the app now finds new versions itself, downloads them after your approval and installs them through Android's own confirm box. Internet is used only for update checks and downloads. The About section has a Check for updates row and the setup has an Allow app updates step.",
-  "changelogHi": "ऐप अपडेट: ऐप अब नए वर्शन खुद ढूँढता है, आपकी इजाज़त के बाद डाउनलोड करता है और Android के अपने कन्फ़र्म बॉक्स से इंस्टॉल होता है। इंटरनेट सिर्फ़ अपडेट की जाँच और डाउनलोड के लिए चलता है। About में Check for updates और सेटअप में Allow app updates जोड़ा गया है।",
+  "changelogEn": "Update checks answer right away with the result spoken. Downloads work on any network. Download progress is spoken in 25 percent steps. After the download is checked, the install opens by itself, with a notification as backup.",
+  "changelogHi": "अपडेट जाँच तुरंत जवाब देती है, बोलकर। डाउनलोड किसी भी नेटवर्क पर चलता है। डाउनलोड प्रगति 25 प्रतिशत के चरणों में बोली जाती है। डाउनलोड जांच के बाद इंस्टॉल अपने-आप खुलता है, बैकअप के लिए नोटिफिकेशन भी।",
   "publishedAt": "2026-12-05"
 }

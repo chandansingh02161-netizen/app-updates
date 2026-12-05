@@ -1,12 +1,12 @@
 {
- "versionCode": 35,
- "versionName": "2.20",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.20/VoiceRouterTTS-2.20.apk",
- "sha256": "d4439ccc126bf95780c5a75040f85da86208c264d04d1dd1f0795ff061ef1247",
- "sizeBytes": 147924,
+ "versionCode": 36,
+ "versionName": "2.21",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.21/VoiceRouterTTS-2.21.apk",
+ "sha256": "37d8516f1f9febb6f915d8da107aaa39d0791aeace1c1690d46a39c03b847280",
+ "sizeBytes": 147932,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "The Log tab now checks whether the system lists our speech as active WHILE it is playing, not seconds after it ended. Every spoken item records how many frames the speaker really played (head moved X of Y frames), so silent speech leaves a clear trace. Every speech request gets an id, and the log shows which engine the system sends speech to (this app or another), plus the accessibility volume. When the log runs full, a visible marker says older lines were dropped.",
- "changelogHi": "Log टैब अब जांचता है कि आवाज़ चलते समय system हमारी आवाज़ को active दिखाता है या नहीं, पहले की तरह खत्म होने के बाद नहीं। हर बोली गई लाइन के साथ लिखा जाता है कि स्पीकर ने कितने frames सच में चलाए (head moved X of Y frames), ताकि खामोश आवाज़ का साफ सबूत मिले। हर speech request को एक id मिलती है, और लॉग दिखाता है कि system आवाज़ किस engine को भेजता है (यह ऐप या कोई और), साथ में accessibility volume भी। लॉग भर जाने पर एक साफ निशान बताता है कि पुरानी lines हटाई गईं।",
+ "changelogEn": "Fixed: Clear log now really clears. The bypass log and keep-alive log files are deleted the moment you press Clear; before, the deletion waited for a background task and the old log could come back if the app was closed right after. The Audio of the last request line is now removed on disk at once, for the same reason.",
+ "changelogHi": "ठीक किया गया: Clear log अब सच में साफ करता है। Clear दबाते ही bypass log और keep-alive log की फाइलें तुरंत मिट जाती हैं; पहले deletion एक background काम का इंतजार करता था, इसलिए ऐप बंद हो जाने पर पुराना लॉग लौट सकता था। इसी वजह से 'Audio of the last request' लाइन भी अब तुरंत डिस्क से हटाई जाती है।",
  "publishedAt": "2026-12-05"
 }

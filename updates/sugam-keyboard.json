@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.3/SugamKeyboard-1.3.apk",
-  "sha256": "78779a18e29fd43a547116ac60b4a2ddf4a58cf9e7c1d29ea6f4cf341c0b3644",
-  "sizeBytes": 12609240,
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.5/SugamKeyboard-1.5.apk",
+  "sha256": "59d5b7465070b1dddf3f9903d369c08aa4fd5b39f957ba59a438a465a27816db",
+  "sizeBytes": 12613336,
   "minVersionCode": 1,
   "certSha256": "fe0ca08de17991375a3ecae5e506fab6217e7964cac2207362a2e22f548d0f07",
-  "changelogEn": "App updates: the keyboard now finds new versions itself, downloads them after your approval and installs them through Android's own confirm box. Internet is used only for update checks and the one-time voice model download. Settings has a Check for updates button and an Allow app updates step.",
-  "changelogHi": "ऐप अपडेट: कीबोर्ड अब नए वर्शन खुद ढूँढता है, आपकी इजाज़त के बाद डाउनलोड करता है और Android के अपने कन्फ़र्म बॉक्स से इंस्टॉल होता है। इंटरनेट सिर्फ़ अपडेट जाँच और वॉयस मॉडल के एक बार डाउनलोड के लिए चलता है। सेटिंग में Check for updates बटन और Allow app updates स्टेप जोड़ा गया है।",
+  "changelogEn": "Check for updates now runs immediately and announces the result. Manual checks always fetch a fresh manifest. The Wi-Fi and mobile-data restriction is removed. After a verified download the Android install dialog opens automatically. Download progress is spoken at 25, 50, 75 and 100 percent.",
+  "changelogHi": "अभी अपडेट जाँचें तुरंत चलता है और नतीजा बोलकर बताता है। मैन्युअल जाँच हमेशा ताज़ा मैनिफ़ेस्ट लाती है। वाई-फ़ाई और मोबाइल-डेटा की पाबंदी हटा दी गई है। सत्यापित डाउनलोड के बाद Android का इंस्टॉल डायलॉग अपने-आप खुलता है। डाउनलोड प्रगति 25, 50, 75 और 100 प्रतिशत पर बोली जाती है।",
   "publishedAt": "2026-12-05"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.11/BetterDownloader-1.11-arm64.apk",
-  "sha256": "d6ec8234436de1c5da624e0a5e3d9765b75223cce9a687dab94c7ff5fa5ab9db",
-  "sizeBytes": 33664735,
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.12/BetterDownloader-1.12-arm64.apk",
+  "sha256": "dd07899a1d08071868b9ed3e8026bb09c2beb81f238c576f96d309913f252076",
+  "sizeBytes": 33674515,
   "minVersionCode": 1,
   "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
-  "changelogEn": "Updates now download on any network, including mobile data and roaming. When the download finishes the app checks it and opens the Android install screen. If that cannot open in the background, an Update ready to install notification appears; tap it to install. Check for updates runs right away and speaks the result. Download progress is announced at 25 percent steps. Update checks always fetch the latest version information.",
-  "changelogHi": "अपडेट अब किसी भी नेटवर्क पर डाउनलोड होते हैं, मोबाइल डेटा और रोमिंग में भी। डाउनलोड पूरा होने पर ऐप उसे जाँचकर Android का इंस्टॉल स्क्रीन खोलता है। अगर वह बैकग्राउंड में न खुले तो Update ready to install नोटिफिकेशन आता है; इंस्टॉल के लिए उस पर टैप करें। Check for updates तुरंत चलता है और नतीजा बोलकर बताता है। डाउनलोड प्रगति 25 प्रतिशत के चरणों पर सुनाई जाती है। अपडेट जाँच हमेशा नवीनतम जानकारी लाती है।",
-  "publishedAt": "2026-12-05"
+  "changelogEn": "New About section in Settings: app version, Check for updates, auto-update setting, and the Join WhatsApp group link, all in one place. New Log option in Settings, right after About: a live record of what the app did, newest first. The log can be shared with the standard Android share sheet, copied, refreshed, or cleared. Update notifications now open the About screen.",
+  "changelogHi": "Settings में नया About सेक्शन: ऐप वर्ज़न, Check for updates, ऑटो-अपडेट सेटिंग और Join WhatsApp group लिंक, सब एक जगह। Settings में About के ठीक बाद नया Log विकल्प: ऐप ने क्या किया, उसका लाइव रिकॉर्ड, नया पहले। लॉग सामान्य Android share sheet से शेयर किया जा सकता है, कॉपी, रीफ्रेश या साफ़ भी किया जा सकता है। अपडेट नोटिफिकेशन अब About स्क्रीन खोलते हैं।",
+  "publishedAt": "2026-12-06"
 }

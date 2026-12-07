@@ -1,12 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.7/SugamKeyboard-1.7.apk",
-  "sha256": "438fe5d230dd4e8eba4c58987277f623e43635eb6e6298e794115b78d1223409",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.8/SugamKeyboard-1.8.apk",
+  "sha256": "5e1c061779ffbf76f5580bac72a6589d795b4073cf4c05e6cefc3ca954e7f7fc",
   "sizeBytes": 12617432,
   "minVersionCode": 1,
   "certSha256": "fe0ca08de17991375a3ecae5e506fab6217e7964cac2207362a2e22f548d0f07",
-  "changelogEn": "Settings has a new Language section: choose English or Hindi for the whole app. English is the default. The voice panel and voice announcements follow your choice. Settings is reorganized with clear section headings. Hindi text that appeared garbled in settings messages, About and voice announcements since version 1.0 is fixed.",
-  "changelogHi": "सेटिंग में नया भाषा सेक्शन है: पूरे ऐप के लिए English या हिंदी चुनें। English डिफ़ॉल्ट है। वॉयस पैनल और वॉयस सूचनाएं आपकी चुनी भाषा में चलती हैं। सेटिंग साफ़ शीर्षकों के साथ व्यवस्थित है। संस्करण 1.0 से सेटिंग संदेशों, About और वॉयस सूचनाओं में बिगड़ा हुआ हिंदी टेक्स्ट ठीक हो गया है।",
+  "changelogEn": "What's new in this version:\n• New What's new section in Settings: read what changed in the latest release.\n• Made for TalkBack: the version and each part of this page are headings, so you can jump straight here by headings.\n• This text always matches the release notes, in English or Hindi as per your language choice.",
+  "changelogHi": "इस संस्करण में नया:\n• सेटिंग में नया 'नया क्या है' सेक्शन: नवीनतम रिलीज़ में क्या बदला, यहाँ पढ़ें।\n• TalkBack के लिए बना: संस्करण और इस पेज का हर हिस्सा शीर्षक है, ताकि आप शीर्षकों से सीधे यहाँ कूद सकें।\n• यह टेक्स्ट हमेशा रिलीज़ नोट्स से मेल खाता है, English या हिंदी में — आपकी भाषा पसंद के अनुसार।",
   "publishedAt": "2026-12-07"
 }

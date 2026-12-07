@@ -1,12 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sugam-keyboard-v1.9/SugamKeyboard-1.9.apk",
-  "sha256": "2e0bc13a29b6d464486f6409979253b6c26ce4c3a379382d0e0ecb5e10451f51",
-  "sizeBytes": 12621528,
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sugam-keyboard-v1.10/SugamKeyboard-1.10.apk",
+  "sha256": "08e3f37769a3ec66e04015f594c5f23a03ab35f406463e2300c6d67a2f1e30c0",
+  "sizeBytes": 12629720,
   "minVersionCode": 1,
   "certSha256": "fe0ca08de17991375a3ecae5e506fab6217e7964cac2207362a2e22f548d0f07",
-  "changelogEn": "What's new in this version:\n• Model downloads are now verified against the source's checksum, so a corrupted model can never be installed silently.\n• Fixed a download failure leaving half-downloaded files behind; a failed download now cleans up after itself.\n• Fixed a rare bug where voice typing could stop working after stopping and starting quickly.\n• The keyboard now fully releases the voice model when the system closes it, using less memory.",
-  "changelogHi": "इस संस्करण में नया:\n• मॉडल डाउनलोड अब स्रोत के चेकसम से जाँचे जाते हैं, ताकि खराब मॉडल चुपचाप इंस्टॉल न हो।\n• डाउनलोड विफल होने पर आधे-अधूरे फ़ाइलें पीछे रह जाती थीं — अब विफल डाउनलोड अपनी सफ़ाई खुद करता है।\n• एक दुर्लभ बग ठीक हुआ जिसमें जल्दी-जल्दी रोककर शुरू करने पर वॉयस टाइपिंग काम करना बंद कर सकती थी।\n• सिस्टम बंद करने पर कीबोर्ड अब वॉयस मॉडल पूरी तरह छोड़ देता है, जिससे कम मेमोरी लगती है।",
+  "changelogEn": "What's new in this version:\n• Model downloads are now checked against fingerprints built into the app itself, so every file is verified even on weak internet, and a corrupted model can never be installed.\n• The keyboard now downloads one fixed, tested snapshot of the speech model, so a change on the model server can never break your app.\n• Fixed: tapping the mic again quickly after stopping now always starts listening — no more silent taps.",
+  "changelogHi": "इस संस्करण में नया:\n• मॉडल डाउनलोड अब ऐप में बने फ़िंगरप्रिंट से जाँचे जाते हैं, ताकि कमज़ोर इंटरनेट पर भी हर फ़ाइल जाँची जाए और खराब मॉडल कभी इंस्टॉल न हो।\n• कीबोर्ड अब स्पीच मॉडल का एक तय, परखा हुआ स्नैपशॉट डाउनलोड करता है, ताकि मॉडल सर्वर पर बदलाव से आपका ऐप कभी न टूटे।\n• ठीक किया: रोकने के तुरंत बाद माइक दबाने पर अब हमेशा सुनना शुरू होता है — अब कोई चुप टैप नहीं।",
   "publishedAt": "2026-12-07"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.8/SugamKeyboard-1.8.apk",
-  "sha256": "5e1c061779ffbf76f5580bac72a6589d795b4073cf4c05e6cefc3ca954e7f7fc",
-  "sizeBytes": 12617432,
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sugam-keyboard-v1.9/SugamKeyboard-1.9.apk",
+  "sha256": "2e0bc13a29b6d464486f6409979253b6c26ce4c3a379382d0e0ecb5e10451f51",
+  "sizeBytes": 12621528,
   "minVersionCode": 1,
   "certSha256": "fe0ca08de17991375a3ecae5e506fab6217e7964cac2207362a2e22f548d0f07",
-  "changelogEn": "What's new in this version:\n• New What's new section in Settings: read what changed in the latest release.\n• Made for TalkBack: the version and each part of this page are headings, so you can jump straight here by headings.\n• This text always matches the release notes, in English or Hindi as per your language choice.",
-  "changelogHi": "इस संस्करण में नया:\n• सेटिंग में नया 'नया क्या है' सेक्शन: नवीनतम रिलीज़ में क्या बदला, यहाँ पढ़ें।\n• TalkBack के लिए बना: संस्करण और इस पेज का हर हिस्सा शीर्षक है, ताकि आप शीर्षकों से सीधे यहाँ कूद सकें।\n• यह टेक्स्ट हमेशा रिलीज़ नोट्स से मेल खाता है, English या हिंदी में — आपकी भाषा पसंद के अनुसार।",
+  "changelogEn": "What's new in this version:\n• Model downloads are now verified against the source's checksum, so a corrupted model can never be installed silently.\n• Fixed a download failure leaving half-downloaded files behind; a failed download now cleans up after itself.\n• Fixed a rare bug where voice typing could stop working after stopping and starting quickly.\n• The keyboard now fully releases the voice model when the system closes it, using less memory.",
+  "changelogHi": "इस संस्करण में नया:\n• मॉडल डाउनलोड अब स्रोत के चेकसम से जाँचे जाते हैं, ताकि खराब मॉडल चुपचाप इंस्टॉल न हो।\n• डाउनलोड विफल होने पर आधे-अधूरे फ़ाइलें पीछे रह जाती थीं — अब विफल डाउनलोड अपनी सफ़ाई खुद करता है।\n• एक दुर्लभ बग ठीक हुआ जिसमें जल्दी-जल्दी रोककर शुरू करने पर वॉयस टाइपिंग काम करना बंद कर सकती थी।\n• सिस्टम बंद करने पर कीबोर्ड अब वॉयस मॉडल पूरी तरह छोड़ देता है, जिससे कम मेमोरी लगती है।",
   "publishedAt": "2026-12-07"
 }

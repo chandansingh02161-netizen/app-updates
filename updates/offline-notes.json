@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.4/OfflineNotes-v1.4.apk",
-  "sha256": "f0384d5701273146d0ad8eab2b6091da005fd97df5b3f3a7020d6dc79c3bc746",
-  "sizeBytes": 137171,
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.5/OfflineNotes-v1.5.apk",
+  "sha256": "09c06c317d29b32c70155b3a9cf99549b2e0446fcb27961c406997accd970453",
+  "sizeBytes": 139387,
   "minVersionCode": 1,
   "certSha256": "928049a5d427f01968e8c45942dd0253cb42c49738ca9464ce200e9f99dccabf",
-  "changelogEn": "All update options are now together in the Settings Updates section: version, auto-check switch, check for updates and download progress. About keeps the privacy note and the WhatsApp link. Notes, audio, backup and import are unchanged.",
-  "changelogHi": "अपडेट के सभी विकल्प अब सेटिंग्स के अपडेट सेक्शन में एक साथ हैं: वर्ज़न, अपने-आप जाँच का स्विच, अपडेट की जाँच और डाउनलोड प्रगति। अबाउट में गोपनीयता नोट और व्हाट्सऐप लिंक रहता है। नोट्स, ऑडियो, बैकअप और इम्पोर्ट पहले जैसे हैं।",
+  "changelogEn": "Update checks now read the update information through the GitHub API, which refreshes faster after a release, and fall back to the older address if the limit is reached. If no server can be reached because of that limit, the app says so. Nothing else changed.",
+  "changelogHi": "अपडेट की जाँच अब अपडेट की जानकारी GitHub API से पढ़ती है, जो रिलीज़ के बाद जल्दी ताज़ा होती है, और सीमा पूरी होने पर पुराने पते पर लौट जाती है। इस सीमा के कारण कोई सर्वर न मिले तो ऐप यह बता देता है। बाकी कुछ नहीं बदला।",
   "publishedAt": "2026-12-07"
 }

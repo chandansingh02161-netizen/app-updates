@@ -1,12 +1,12 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.15/BetterDownloader-1.15-arm64.apk",
-  "sha256": "04415a18a8d77cc67e7d141ff1b03c1453c5fd7afada8ddaae1e62d2992f7cd7",
-  "sizeBytes": 33686519,
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.16/BetterDownloader-1.16-arm64.apk",
+  "sha256": "d3131145bf7385addc678ed92221e800c2fae9a06043ef86f74743761528a946",
+  "sizeBytes": 33689983,
   "minVersionCode": 1,
   "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
-  "changelogEn": "New Language section in Settings: English or Hindi. English is now the default on every phone, including phones set to Hindi; choose Hindi in Settings > Language to switch. Settings buttons are grouped under headings.",
-  "changelogHi": "Settings में नया भाषा (Language) सेक्शन: English या हिन्दी। अब हर फ़ोन पर English डिफ़ॉल्ट है, हिन्दी वाले फ़ोन पर भी। हिन्दी के लिए Settings > Language में हिन्दी चुनें। Settings के बटन अब शीर्षकों के नीचे हैं।",
+  "changelogEn": "New What's new section in Settings. It shows the latest version and what changed, with headings for TalkBack. Fix: Settings backup now also saves and restores the audio bitrate and sample rate. Before, they were lost on restore. Nothing else changed.",
+  "changelogHi": "Settings में नया 'नया क्या है' सेक्शन। इसमें सबसे नया वर्शन और बदलाव दिखते हैं, TalkBack के लिए शीर्षकों के साथ। सुधार: Settings बैकअप अब ऑडियो बिटरेट और सैंपल रेट भी सेव और रीस्टोर करता है। पहले रीस्टोर पर ये खो जाते थे। और कुछ नहीं बदला।",
   "publishedAt": "2026-12-07"
 }

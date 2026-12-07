@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.6/SugamKeyboard-1.6.apk",
-  "sha256": "c91fff8a53283cd8eb1ff967afc2e21c45c2140b7f249c4b05962596999b9bcb",
-  "sizeBytes": 12613336,
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/v1.7/SugamKeyboard-1.7.apk",
+  "sha256": "438fe5d230dd4e8eba4c58987277f623e43635eb6e6298e794115b78d1223409",
+  "sizeBytes": 12617432,
   "minVersionCode": 1,
   "certSha256": "fe0ca08de17991375a3ecae5e506fab6217e7964cac2207362a2e22f548d0f07",
-  "changelogEn": "Update checks now use GitHub's fresher channel, so a new version appears within about a minute. When nothing changed, the saved copy is reused instead of downloading again. If GitHub's hourly limit is reached, a clear message is shown and the direct link is used.",
-  "changelogHi": "अपडेट जाँच अब GitHub के ताज़ा चैनल से होती है, इसलिए नया वर्शन करीब एक मिनट में दिखता है। कुछ न बदलने पर सहेजी हुई कॉपी दुबारा इस्तेमाल होती है। GitHub की घंटे की सीमा पूरी होने पर साफ़ संदेश दिखता है और सीधा लिंक इस्तेमाल होता है।",
+  "changelogEn": "Settings has a new Language section: choose English or Hindi for the whole app. English is the default. The voice panel and voice announcements follow your choice. Settings is reorganized with clear section headings. Hindi text that appeared garbled in settings messages, About and voice announcements since version 1.0 is fixed.",
+  "changelogHi": "सेटिंग में नया भाषा सेक्शन है: पूरे ऐप के लिए English या हिंदी चुनें। English डिफ़ॉल्ट है। वॉयस पैनल और वॉयस सूचनाएं आपकी चुनी भाषा में चलती हैं। सेटिंग साफ़ शीर्षकों के साथ व्यवस्थित है। संस्करण 1.0 से सेटिंग संदेशों, About और वॉयस सूचनाओं में बिगड़ा हुआ हिंदी टेक्स्ट ठीक हो गया है।",
   "publishedAt": "2026-12-07"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.1",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/jyotish-setu-v0.3.1/JyotishSetu-v0.3.1.apk",
-  "sha256": "6477e796aa1e1d24fee665b5100977cda2939deeb5ff7175389e56ae2a89258a",
-  "sizeBytes": 13282770,
+  "versionCode": 7,
+  "versionName": "0.3.2",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/jyotish-setu-v0.3.2/JyotishSetu-v0.3.2.apk",
+  "sha256": "4fea8f5e01bc10b5d7dac974b1c82f2f11770ac146af6f53517c9d0fe49b7f4d",
+  "sizeBytes": 13286933,
   "minVersionCode": 1,
   "certSha256": "72864e225152bd276078ddaaf928db09f2366c48cba1ff2ceb095af9bb2df4fe",
-  "changelogEn": "Settings now has a Language section where you choose English or Hindi. The app starts in English by default; a language you already chose is kept. The calculation options are grouped under a Calculation heading. Nothing else changed.",
-  "changelogHi": "सेटिंग्स में अब भाषा का एक अलग भाग है, जहाँ आप English या हिंदी चुन सकते हैं। ऐप डिफ़ॉल्ट रूप से English में खुलता है; पहले चुनी हुई भाषा बनी रहती है। गणना के विकल्प अब \"गणना\" शीर्षक के नीचे हैं। बाकी कुछ नहीं बदला।",
+  "changelogEn": "Settings now has a What's new section. It shows the changes of the latest version, under a heading with the version name and code. It follows the app language, English or Hindi. Nothing else changed.",
+  "changelogHi": "सेटिंग्स में अब \"नया क्या है\" का एक भाग है। इसमें नवीनतम संस्करण के बदलाव दिखते हैं, शीर्षक में संस्करण का नाम और कोड होता है। यह ऐप की भाषा, English या हिंदी, के अनुसार चलता है। बाकी कुछ नहीं बदला।",
   "publishedAt": "2026-12-07"
 }

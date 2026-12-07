@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.5/OfflineNotes-v1.5.apk",
-  "sha256": "09c06c317d29b32c70155b3a9cf99549b2e0446fcb27961c406997accd970453",
-  "sizeBytes": 139387,
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.6/OfflineNotes-v1.6.apk",
+  "sha256": "a8923b6fdea6009fd92289317673c6f693a4318e615a60262e38d937aaebd3e9",
+  "sizeBytes": 141400,
   "minVersionCode": 1,
   "certSha256": "928049a5d427f01968e8c45942dd0253cb42c49738ca9464ce200e9f99dccabf",
-  "changelogEn": "Update checks now read the update information through the GitHub API, which refreshes faster after a release, and fall back to the older address if the limit is reached. If no server can be reached because of that limit, the app says so. Nothing else changed.",
-  "changelogHi": "अपडेट की जाँच अब अपडेट की जानकारी GitHub API से पढ़ती है, जो रिलीज़ के बाद जल्दी ताज़ा होती है, और सीमा पूरी होने पर पुराने पते पर लौट जाती है। इस सीमा के कारण कोई सर्वर न मिले तो ऐप यह बता देता है। बाकी कुछ नहीं बदला।",
+  "changelogEn": "Settings now has a What's new section. It shows the changes of the latest version, under a heading with the version name and code. It follows the app language, English or Hindi. Nothing else changed.",
+  "changelogHi": "सेटिंग्स में अब \"नया क्या है\" का एक भाग है। इसमें नवीनतम संस्करण के बदलाव दिखते हैं, शीर्षक में संस्करण का नाम और कोड होता है। यह ऐप की भाषा, English या हिंदी, के अनुसार चलता है। बाकी कुछ नहीं बदला।",
   "publishedAt": "2026-12-07"
 }

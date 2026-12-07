@@ -1,12 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.13/BetterDownloader-1.13-arm64.apk",
-  "sha256": "f3423b3cd7f7c4e24ed384f593877ba8a1e40ca4345f47a52f00fefc30b3377f",
-  "sizeBytes": 33680439,
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.14/BetterDownloader-1.14-arm64.apk",
+  "sha256": "3927ff12a32fe73b7e1563df9bd0b055ff28db1255867edaf2eb632317e6befd",
+  "sizeBytes": 33683879,
   "minVersionCode": 1,
   "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
-  "changelogEn": "Settings is now organised into separate sections: Format, Update, About and Log. Format holds audio format, video quality, sample rate and Remember my choice, and these options are removed from the Home screen. Home shows one line with the current download format. Update holds the app update check and the yt-dlp update together; update notifications open it. About shows the app version and the WhatsApp group link.",
-  "changelogHi": "Settings अब अलग-अलग सेक्शन में बँटा है: Format, Update, About और Log। Format में ऑडियो फ़ॉर्मैट, वीडियो क्वालिटी, सैम्पल रेट और मेरी पसंद याद रखें हैं, और ये विकल्प Home स्क्रीन से हटा दिए गए हैं। Home पर मौजूदा डाउनलोड फ़ॉर्मैट की एक पंक्ति दिखती है। Update में ऐप अपडेट जाँच और yt-dlp अपडेट साथ हैं; अपडेट नोटिफिकेशन इसे खोलते हैं। About में ऐप वर्ज़न और WhatsApp ग्रुप लिंक है।",
+  "changelogEn": "Update checks now see a new version within about a minute of release. If GitHub's request limit is reached, the app falls back to the old source and says so clearly if it cannot check. Nothing else changed.",
+  "changelogHi": "अपडेट जाँच अब नया वर्शन आने के करीब एक मिनट के भीतर देख लेती है। अगर GitHub की रिक्वेस्ट सीमा पूरी हो जाए तो ऐप पुराने स्रोत से जाँचता है, और जाँच न हो पाए तो साफ़ बताता है। और कुछ नहीं बदला।",
   "publishedAt": "2026-12-07"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/jyotish-setu-v0.3.0/JyotishSetu-v0.3.0.apk",
-  "sha256": "152909c31f75cc30e3ec6a635b79e9e00dae26470fcc767b90ffbc947c49b252",
+  "versionCode": 6,
+  "versionName": "0.3.1",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/jyotish-setu-v0.3.1/JyotishSetu-v0.3.1.apk",
+  "sha256": "6477e796aa1e1d24fee665b5100977cda2939deeb5ff7175389e56ae2a89258a",
   "sizeBytes": 13282770,
   "minVersionCode": 1,
   "certSha256": "72864e225152bd276078ddaaf928db09f2366c48cba1ff2ceb095af9bb2df4fe",
-  "changelogEn": "You can now choose the Rahu/Ketu node in Settings: Mean node (the default) or True node, and every chart says which one was used. The app can now check for updates itself (Settings, Updates) and install them after you approve.",
-  "changelogHi": "अब सेटिंग्स में राहु/केतु नोड चुन सकते हैं: मीन नोड (डिफ़ॉल्ट) या ट्रू नोड, और हर कुंडली में लिखा होता है कि कौन सा इस्तेमाल हुआ। ऐप अब खुद अपडेट जाँच सकता है (सेटिंग्स, अपडेट) और आपकी मंज़ूरी के बाद इंस्टॉल कर सकता है।",
+  "changelogEn": "Settings now has a Language section where you choose English or Hindi. The app starts in English by default; a language you already chose is kept. The calculation options are grouped under a Calculation heading. Nothing else changed.",
+  "changelogHi": "सेटिंग्स में अब भाषा का एक अलग भाग है, जहाँ आप English या हिंदी चुन सकते हैं। ऐप डिफ़ॉल्ट रूप से English में खुलता है; पहले चुनी हुई भाषा बनी रहती है। गणना के विकल्प अब \"गणना\" शीर्षक के नीचे हैं। बाकी कुछ नहीं बदला।",
   "publishedAt": "2026-12-07"
 }

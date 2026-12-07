@@ -1,12 +1,12 @@
 {
- "versionCode": 36,
- "versionName": "2.21",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.21/VoiceRouterTTS-2.21.apk",
- "sha256": "37d8516f1f9febb6f915d8da107aaa39d0791aeace1c1690d46a39c03b847280",
- "sizeBytes": 147932,
+ "versionCode": 37,
+ "versionName": "2.22",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.22/VoiceRouterTTS-2.22.apk",
+ "sha256": "221add047fc3695b352a0987197dfc91208642c4cabeb177fab4cc96e20cef3f",
+ "sizeBytes": 149688,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Fixed: Clear log now really clears. The bypass log and keep-alive log files are deleted the moment you press Clear; before, the deletion waited for a background task and the old log could come back if the app was closed right after. The Audio of the last request line is now removed on disk at once, for the same reason.",
- "changelogHi": "ठीक किया गया: Clear log अब सच में साफ करता है। Clear दबाते ही bypass log और keep-alive log की फाइलें तुरंत मिट जाती हैं; पहले deletion एक background काम का इंतजार करता था, इसलिए ऐप बंद हो जाने पर पुराना लॉग लौट सकता था। इसी वजह से 'Audio of the last request' लाइन भी अब तुरंत डिस्क से हटाई जाती है।",
- "publishedAt": "2026-12-05"
+ "changelogEn": "Update checks now use GitHub's API, which shows a new release within about a minute instead of up to 5 minutes. If GitHub's check limit is reached, the app uses the older source and says the answer can be up to 5 minutes old. Nothing else changed. Not tested on the phone: the update from 2.21 to 2.22 and the rate-limit sentence with TalkBack.",
+ "changelogHi": "Update check ab GitHub ke API se hota hai, isliye nayi release lagbhag ek minute mein dikhti hai (pehle 5 minute tak lag sakte the). Agar GitHub ki check limit khatam ho jaye to app purana source use karti hai aur batati hai ki jawab 5 minute purana ho sakta hai. Aur kuch nahi badla. Phone par test nahi hua: 2.21 se 2.22 update aur rate-limit wala sentence TalkBack ke saath.",
+ "publishedAt": "2026-12-07"
 }

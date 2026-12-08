@@ -1,12 +1,12 @@
 {
-  "versionCode": 1,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sur-player-v2.0/SurPlayer-2.0.apk",
-  "sha256": "7dfaec436b72fa8f854e63c9bd5507c657434387119173bbd81e3bab8a1aedbe",
+  "versionCode": 2,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sur-player-v2.0.1/SurPlayer-2.0.1.apk",
+  "sha256": "6f5c43630d51cfc1d7162db3dd3fdbc69dcff455a12b90eb4c3561c1e94f560b",
   "sizeBytes": 3847583,
   "minVersionCode": 1,
   "certSha256": "413a8d8209bfa14baacb2f0ae6705d3da5fa19fa4834f9e0999880d91aee32b9",
-  "changelogEn": "What's new in Sur Player 2.0:\n• Language option in Settings: Hindi and English, with English as the default.\n• What's new section in Settings: see what changed in each version.\n• In-app updates: check for a new version from Settings, and get a notice when one is ready.\n• Permissions section in Settings: each permission the app needs, the reason why, and a button to allow it.\n• A Clear button next to Share diagnostic log.\n• This is a fresh rebuild of the player. If you have an older version (1.7 or before), uninstall it before installing this one.",
-  "changelogHi": "सुर प्लेयर 2.0 में नया:\n• सेटिंग में भाषा का विकल्प: हिन्दी और English, डिफ़ॉल्ट English।\n• सेटिंग में 'नया क्या है' भाग: हर संस्करण में क्या बदला, यहाँ देखें।\n• ऐप में अपडेट: सेटिंग से नए संस्करण की जाँच करें, तैयार होने पर सूचना मिलेगी।\n• सेटिंग में अनुमतियों का भाग: हर अनुमति, उसका कारण और अनुमति देने का बटन।\n• डायग्नोस्टिक लॉग साझा करने के साथ अब लॉग मिटाने का बटन भी।\n• यह प्लेयर का नया निर्माण है। पुराना संस्करण (1.7 या उससे पहले) हो तो पहले उसे अनइंस्टॉल करें।",
+  "changelogEn": "What's new in Sur Player 2.0.1:\n• Scale buttons now behave exactly like the old 1.7 version: no extra spoken message on every press.\n• The pitch line, scale line and diagnostics line can now be reached by swiping, so TalkBack can read them any time.\n• Small fixes in the diagnostics line and the diagnostic log.",
+  "changelogHi": "सुर प्लेयर 2.0.1 में नया:\n• सुर बदलने के बटन अब बिल्कुल पुराने 1.7 संस्करण जैसे काम करते हैं: हर दबाव पर अलग से बोला गया संदेश बंद।\n• सुर वाली पंक्ति, स्केल वाली पंक्ति और डायग्नोस्टिक पंक्ति अब स्वाइप करके पढ़ी जा सकती हैं, TalkBack से कभी भी।\n• डायग्नोस्टिक पंक्ति और डायग्नोस्टिक लॉग में छोटे सुधार।",
   "publishedAt": "2026-12-08"
 }

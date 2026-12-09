@@ -1,0 +1,9 @@
+{
+  "versionName": "2.0.1",
+  "addonUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/multi-voice-router-v2.0.1/MultiVoiceRouter-2.0.1.nvda-addon",
+  "sha256": "172b48a76c5200117a574f4f910bf9cc4ae217c45a8f2ddf5b33448360bb9ef2",
+  "sizeBytes": 21592,
+  "changelogEn": "The settings page now has the update controls the rest of the add-on already pointed at: the installed version, Check for updates now, Download and install the new version, and a status line that is spoken as well as shown. A check that could not be made says so instead of claiming you have the newest version. A language row's voice list is now read when you first reach that row, not when the page opens, so a heavy synthesizer cannot freeze the settings dialog. The shortest run of Latin letters read as English inside Hindi now has its own control. Version 2.0.0 reads English with one synthesizer and Hindi with another, working the language out from the letters themselves with no model and no download.",
+  "changelogHi": "Settings पेज में अब वे अपडेट नियंत्रण हैं जिनकी ओर बाकी add-on पहले से इशारा करता था: मौजूदा वर्ज़न, Check for updates now, Download and install the new version, और एक स्थिति-पंक्ति जो दिखने के साथ बोली भी जाती है। जाँच हो न सके तो वह साफ़ कहता है, यह नहीं कहता कि आपके पास नवीनतम वर्ज़न है। किसी भाषा की आवाज़-सूची अब उस पंक्ति पर पहुँचने पर पढ़ी जाती है, पेज खुलने पर नहीं, इसलिए भारी सिंथेसाइज़र settings को जमा नहीं सकता। हिंदी के बीच अंग्रेज़ी अक्षरों का सबसे छोटा टुकड़ा अब अपने नियंत्रण से तय होता है। वर्ज़न 2.0.0 अंग्रेज़ी एक सिंथेसाइज़र से और हिंदी दूसरे से पढ़ता है, भाषा अक्षरों से ही पहचानता है, न मॉडल न डाउनलोड।",
+  "publishedAt": "2026-12-09"
+}

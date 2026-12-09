@@ -1,12 +1,12 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.18/BetterDownloader-1.18-arm64.apk",
-  "sha256": "fdc39596ee50bd95d5dbb0379a479e7daae0146f478804890ed3e45e8741c4c6",
-  "sizeBytes": 33704679,
+  "versionCode": 22,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.19/BetterDownloader-1.19-arm64.apk",
+  "sha256": "49c6db23e16c4903eb4a85bb708bbecbf4e1c047aed7f9e48835f4678db5222b",
+  "sizeBytes": 33623027,
   "minVersionCode": 1,
   "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
-  "changelogEn": "YouTube playlists now have no limit on the number of videos. The whole playlist downloads, one item after another (YouTube itself allows at most 5,000 videos in a playlist). A long playlist no longer floods you with notifications. You get one summary when it finishes: how many were saved, failed or canceled. After an update, this What's new window opens once, the first time you open the app. Fix: the CPU wake lock is renewed, so a playlist running longer than 4 hours keeps going. Fix: the \"Reading playlist\" row can no longer be resumed as a normal download. Android limit: about every 6 hours Android stops background downloads. Open the app and the playlist continues where it stopped.",
-  "changelogHi": "YouTube प्लेलिस्ट में अब वीडियो की संख्या की कोई सीमा नहीं। पूरी प्लेलिस्ट एक के बाद एक डाउनलोड होती है (YouTube खुद एक प्लेलिस्ट में अधिकतम 5,000 वीडियो रखने देता है)। लंबी प्लेलिस्ट अब नोटिफ़िकेशन की बाढ़ नहीं लाती। खत्म होने पर एक ही सारांश आता है: कितने सेव हुए, कितने असफल या रद्द। अपडेट के बाद, app पहली बार खोलने पर यह What's new विंडो एक बार खुलती है। सुधार: CPU वेक लॉक दोबारा लिया जाता है, इसलिए 4 घंटे से लंबी प्लेलिस्ट चलती रहती है। सुधार: \"प्लेलिस्ट पढ़ी जा रही है\" वाली पंक्ति अब सामान्य डाउनलोड की तरह दोबारा शुरू नहीं हो सकती। Android की सीमा: करीब हर 6 घंटे में Android बैकग्राउंड डाउनलोड रोक देता है। app खोलें तो प्लेलिस्ट वहीं से आगे चलती है।",
+  "changelogEn": "Instagram: share a Reel or video post to Better Downloader and it downloads, with no login. Instagram sometimes blocks this; the app then says why in plain words. If Instagram refuses a link, the app now says in plain words why (private post, no video, too many requests, blocked) and what to do next. A post with several videos now saves every video, and the app tells you how many files were saved. Instagram files are named with the username and post code, so one user's posts do not overwrite each other.",
+  "changelogHi": "Instagram: रील या वीडियो पोस्ट को Better Downloader में शेयर करें, बिना लॉगिन डाउनलोड होगी। Instagram कभी-कभी रोक देता है, तब app सीधे शब्दों में कारण बताता है। अगर Instagram लिंक मना कर दे, तो app अब सीधे शब्दों में कारण बताता है (प्राइवेट पोस्ट, वीडियो नहीं, बहुत अनुरोध, रोक) और आगे क्या करें। कई वीडियो वाली पोस्ट में अब हर वीडियो सेव होता है, और app बताता है कि कितनी फ़ाइलें सेव हुईं। Instagram फ़ाइलों के नाम में यूज़रनेम और पोस्ट कोड होता है, ताकि एक यूज़र की पोस्ट एक-दूसरे को न मिटाएँ।",
   "publishedAt": "2026-12-09"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.16/BetterDownloader-1.16-arm64.apk",
-  "sha256": "d3131145bf7385addc678ed92221e800c2fae9a06043ef86f74743761528a946",
-  "sizeBytes": 33689983,
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.17/BetterDownloader-1.17-arm64.apk",
+  "sha256": "f5562f03c01eeb30096ad011173401ccfc638da27a464f93e97d87055e70fb72",
+  "sizeBytes": 33700271,
   "minVersionCode": 1,
   "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
-  "changelogEn": "New What's new section in Settings. It shows the latest version and what changed, with headings for TalkBack. Fix: Settings backup now also saves and restores the audio bitrate and sample rate. Before, they were lost on restore. Nothing else changed.",
-  "changelogHi": "Settings में नया 'नया क्या है' सेक्शन। इसमें सबसे नया वर्शन और बदलाव दिखते हैं, TalkBack के लिए शीर्षकों के साथ। सुधार: Settings बैकअप अब ऑडियो बिटरेट और सैंपल रेट भी सेव और रीस्टोर करता है। पहले रीस्टोर पर ये खो जाते थे। और कुछ नहीं बदला।",
-  "publishedAt": "2026-12-07"
+  "changelogEn": "New Playlist section in Settings: choose what happens when a YouTube link is part of a playlist (ask, whole playlist, or only the video), the download order (start to end or end to start), and numbered file names so files sort in playlist order. YouTube playlist links now download the whole playlist, one item after another, using your chosen format. Up to 300 items per download. Other sites still download one video. Fix: notification channel names now follow the app language after you change it. Fix: safer unpacking of the bundled audio converter, and a thread-safety fix in the converter log.",
+  "changelogHi": "Settings में नया प्लेलिस्ट सेक्शन: YouTube लिंक प्लेलिस्ट का हिस्सा हो तो क्या हो (पूछें, पूरी प्लेलिस्ट, या सिर्फ़ वीडियो), डाउनलोड का क्रम (शुरू से अंत या अंत से शुरू), और नंबर वाले फ़ाइल नाम ताकि फ़ाइलें प्लेलिस्ट के क्रम में रहें। YouTube प्लेलिस्ट लिंक अब पूरी प्लेलिस्ट एक के बाद एक डाउनलोड करते हैं, आपके चुने फ़ॉर्मैट में। एक बार में 300 आइटम तक। दूसरी साइटों पर अब भी एक वीडियो। सुधार: भाषा बदलने के बाद नोटिफ़िकेशन चैनल के नाम भी नई भाषा में हो जाते हैं। सुधार: बंडल किए ऑडियो कन्वर्टर की अनज़िप सुरक्षा और उसके लॉग में थ्रेड-सेफ़्टी सुधार।",
+  "publishedAt": "2026-12-09"
 }

@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.0",
-  "addonUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/volume-adjust-v1.1.0/VolumeAdjust-1.1.0.nvda-addon",
-  "sha256": "79f40466874a2dd40eeeb69e294a302ce758ba64518b2dff23f94192e97a2c00",
-  "sizeBytes": 22562,
-  "changelogEn": "Updates arrive inside the add-on: Settings, Volume Adjust shows the installed version, checks for a new one, and installs it only when you ask. Muting is always announced first: NVDA says Muted, press Enter to unmute, and only then does the sound stop. The ring has a last row, Mute, reached with the arrows and turned on and off with Enter. M only mutes while the ring is open, and it is never a key on its own.",
-  "changelogHi": "अपडेट अब add-on के अंदर से आते हैं: Settings, Volume Adjust में मौजूदा वर्ज़न दिखता है, नया वर्ज़न जाँचा जा सकता है, और install तभी होता है जब आप कहें। म्यूट से पहले हमेशा आवाज़ आती है: NVDA कहता है Muted, press Enter to unmute, और उसके बाद ही आवाज़ बंद होती है। रिंग में आखिरी पंक्ति Mute है, जिस तक तीरों से पहुँचते हैं और Enter से चालू-बंद करते हैं। M सिर्फ़ तब म्यूट करता है जब रिंग खुली हो, और M अकेला कभी कुंजी नहीं है।",
+  "versionName": "1.1.1",
+  "addonUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/volume-adjust-v1.1.1/VolumeAdjust-1.1.1.nvda-addon",
+  "sha256": "2a7f52fc32d30259b4a3d901f5c9a1f189fe56b21374f65764b808d0d8e276eb",
+  "sizeBytes": 24141,
+  "changelogEn": "The warning before a mute is now always heard on NVDA 2026.1 and 2026.2 as well: the add-on asked NVDA whether it was still speaking in a way that only works from 2026.3 on, so it muted at once and cut off its own warning. Enter on the ring now brings the sound back whenever the whole computer is muted, whatever row is in front. The note that keeps NVDA from starting silent is created in NVDA's base configuration when missing. Check for updates now speaks its result, and says plainly when it could not check instead of claiming you have the newest version. A second mute request no longer drops one still waiting to be spoken.",
+  "changelogHi": "म्यूट से पहले की आवाज़ अब NVDA 2026.1 और 2026.2 पर भी पूरी सुनाई देती है: add-on NVDA से यह पूछ रहा था कि वह बोल रहा है या नहीं, ऐसे तरीके से जो सिर्फ़ 2026.3 से काम करता है, इसलिए वह तुरंत म्यूट कर देता था और अपनी ही चेतावनी काट देता था। रिंग में Enter अब तब भी आवाज़ वापस लाता है जब पूरा कंप्यूटर म्यूट हो, चाहे सामने कोई भी पंक्ति हो। NVDA को चुप शुरू होने से रोकने वाला नोट अब NVDA की मूल configuration में बनता है। Check for updates अब अपना नतीजा बोलकर भी बताता है, और जब जाँच हो ही न सके तो साफ़ कहता है। दूसरा म्यूट अनुरोध अब पहले वाले को नहीं गिराता।",
   "publishedAt": "2026-12-09"
 }

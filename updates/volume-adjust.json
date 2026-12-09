@@ -1,0 +1,9 @@
+{
+  "versionName": "1.1.0",
+  "addonUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/volume-adjust-v1.1.0/VolumeAdjust-1.1.0.nvda-addon",
+  "sha256": "79f40466874a2dd40eeeb69e294a302ce758ba64518b2dff23f94192e97a2c00",
+  "sizeBytes": 22562,
+  "changelogEn": "Updates arrive inside the add-on: Settings, Volume Adjust shows the installed version, checks for a new one, and installs it only when you ask. Muting is always announced first: NVDA says Muted, press Enter to unmute, and only then does the sound stop. The ring has a last row, Mute, reached with the arrows and turned on and off with Enter. M only mutes while the ring is open, and it is never a key on its own.",
+  "changelogHi": "अपडेट अब add-on के अंदर से आते हैं: Settings, Volume Adjust में मौजूदा वर्ज़न दिखता है, नया वर्ज़न जाँचा जा सकता है, और install तभी होता है जब आप कहें। म्यूट से पहले हमेशा आवाज़ आती है: NVDA कहता है Muted, press Enter to unmute, और उसके बाद ही आवाज़ बंद होती है। रिंग में आखिरी पंक्ति Mute है, जिस तक तीरों से पहुँचते हैं और Enter से चालू-बंद करते हैं। M सिर्फ़ तब म्यूट करता है जब रिंग खुली हो, और M अकेला कभी कुंजी नहीं है।",
+  "publishedAt": "2026-12-09"
+}

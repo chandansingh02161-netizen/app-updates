@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Multi Voice Router 2.0.2</title>
+</head>
+<body>
+<h1>Multi Voice Router 2.0.2</h1>
+
+<h2>What's new in 2.0.2</h2>
+<ul>
+<li>The add-on now states its licence properly: every source file names the GNU General Public License version 2 or later, the full text ships inside the add-on as LICENCE.txt, and the manifest points at the published source code. Nothing about how the add-on works has changed.</li>
+</ul>
+
+<h2>What's new in 2.0.1</h2>
+<ul>
+<li>The settings page now carries the update controls the rest of the add-on was already pointing at: the installed version, Check for updates now, Download and install the new version, and a status line that is spoken as well as shown. A check that could not be made says so, instead of claiming you have the newest version.</li>
+<li>The voice list for a language is read when you first reach that row, not when the page opens. Starting a heavy synthesizer on NVDA's interface thread could freeze the settings dialog, or throw its own window on top of it, for a list you may never look at.</li>
+<li>There is now a control for the shortest run of Latin letters read as English inside Hindi, which was in the settings but not on the page.</li>
+</ul>
+
+<h2>What it does</h2>
+<p>It reads English with one synthesizer and Hindi with another. It appears in NVDA's Synthesizer list as "Multi Voice Router"; choose it there, then choose which installed synthesizer reads each language.</p>
+<p>The language is worked out from the letters themselves. Hindi is written in Devanagari and English in Latin letters, and the two cannot be confused, so there is no model to download, no dictionary and no statistics: a table of character ranges answers it, and the answer cannot drift the way a downloaded model can.</p>
+<p>One language command is put in front of each change of script, and nothing else about the speech is touched. If anything about the reading fails, the speech is passed on exactly as it came.</p>
+<p>NVDA menu, Preferences, Settings, Multi Voice Router holds one row for each language:</p>
+<ul>
+<li>The synthesizer that reads it.</li>
+<li>The voice inside that synthesizer.</li>
+<li>Its own rate, pitch and volume, or NVDA's own values, which is the default. NVDA plus Control plus the arrows keeps working on the language in front when a language is left on NVDA's values.</li>
+<li>Punctuation for that language: shown, but greyed out, because it comes in version 2.1.</li>
+</ul>
+<p>And the switches that decide how eagerly a change of script becomes a change of voice:</p>
+<ul>
+<li>Route each language to its own synthesizer, on by default. Off, everything is read by the default language's synthesizer and nothing else changes.</li>
+<li>Change the voice only at the end of a word, on by default, so a word being typed or a script change inside a word never flips the voice in the middle.</li>
+<li>The shortest run of Devanagari letters read as Hindi.</li>
+<li>The shortest run of Latin letters read as English inside Hindi, so a short name or code stays in the Hindi voice.</li>
+<li>How numbers are read: in the language around them, or always in Hindi, or always in English.</li>
+</ul>
+<p>A short run of Latin letters inside Hindi text stays Hindi unless it is a real word, so a name or a file name is not read in the English voice.</p>
+
+<h2>What it does not do</h2>
+<ul>
+<li>It does not remove the pause at a change of language. Each change starts the other synthesizer, about a second with SAPI 5 voices.</li>
+<li>It does not work with NVDA's Automatic language switching setting off. Without it NVDA removes the language before any synthesizer sees the speech, and everything is read with the default language's synthesizer. It says so once if it finds that setting off.</li>
+<li>It does not separate any language except Hindi and English yet.</li>
+<li>It does not set punctuation per language yet. The rows are there, greyed out, for version 2.1.</li>
+<li>It does not change any other synthesizer's saved settings. The chosen synthesizer is started, given the values for the moment, and stopped when the synthesizer is changed or NVDA closes.</li>
+<li>It does not download a model, and it needs no internet except for the once-a-day update check.</li>
+<li>It registers a speech filter, but that filter is inert unless this synthesizer is the one selected: it adds language commands to the speech and changes nothing else, and another synthesizer gets the speech exactly as it was.</li>
+</ul>
+
+<h2>The way back</h2>
+<p>If the voice disappears, goes silent, or reads everything in the wrong language, these are the exact keys, and they work without hearing anything:</p>
+<ol>
+<li>NVDA plus Control plus S opens the Select Synthesizer dialog. Choose "eSpeak NG" and press Enter. NVDA speaks again at once.</li>
+<li>The same list is in NVDA menu, Preferences, Settings, Speech, Synthesizer.</li>
+<li>To stop the routing but keep the add-on: NVDA menu, Preferences, Settings, Multi Voice Router, uncheck "Route each language to its own synthesizer", then OK. Everything is then read by the default language's synthesizer.</li>
+<li>To take the add-on out: NVDA menu, Tools, Add-on Store, the Installed add-ons tab, Multi Voice Router, Remove. NVDA restarts and your previous synthesizer is back.</li>
+</ol>
+<p>Nothing in this add-on can mute the computer or change another synthesizer's saved settings, so none of these steps can be blocked by it.</p>
+
+<h2>What was not tested on a real machine</h2>
+<p>This build was written and tested without NVDA and without Windows: the tests run the add-on's own code against stand-ins for NVDA's modules. These things could only be settled on your machine, and are not claimed:</p>
+<ul>
+<li>Whether NVDA 2026.1 and later accept this synthesizer as tested. The manifest says it was tested up to NVDA 2026.3.2; nothing has actually been run inside NVDA.</li>
+<li>How long the pause at a change of language is with your synthesizers. About a second is an estimate from SAPI 5 voices, not a measurement.</li>
+<li>Whether your synthesizers report their voices and their settings the way this add-on expects. A synthesizer that cannot start is replaced by eSpeak NG for that piece, and the log says so.</li>
+<li>Whether the split between Hindi and English matches how you write. The rules are on the settings page so they can be changed, but the defaults were not tried against your own text.</li>
+<li>Whether any other add-on already uses the same keys. This add-on takes no keys of its own beyond the settings page.</li>
+</ul>
+
+<h2>Updates</h2>
+<p>NVDA menu, Preferences, Settings, Multi Voice Router. The page shows the installed version, has Check for updates now, and Download and install the new version appears only when a newer version exists. It reads a small version file from the public app-updates repository, the same one the other apps use; the downloaded add-on is checked against its published size and SHA-256 before it is opened, so NVDA asks whether to install it. An add-on file is not signed; that published hash is the check. Every status is spoken as well as shown, including when the check could not be made at all. One automatic check runs a day, in the background, and says one short notice when a new version exists.</p>
+
+<h2>What it needs</h2>
+<p>NVDA 2026.1 or later, and at least one other synthesizer installed for each language you want routed. No administrator rights. No file outside NVDA's own configuration. Everything it saves lives in NVDA's settings, so it moves with a portable copy of NVDA and disappears with it.</p>
+
+<h2>Not the other routing add-ons</h2>
+<p>This is not Auto TTS, not Dialingo, not WorldVoice, not enhanced language switching, and not the Volume Adjust add-on. It installs its own synthesizer named Multi Voice Router and shares no settings with any of them.</p>
+<h2>Licence and source</h2>
+<p>Multi Voice Router is free software under the GNU General Public License, version 2 or later. The full text ships with the add-on as LICENCE.txt. The source code is published at <a href="https://github.com/chandansingh02161-netizen/app-updates">https://github.com/chandansingh02161-netizen/app-updates</a>, in the source/multiVoiceRouter folder.</p>
+
+</body>
+</html>

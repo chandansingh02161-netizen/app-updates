@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Windows Voice Router 1.0.2</title>
+</head>
+<body>
+<h1>Windows Voice Router 1.0.2</h1>
+<p>Reads text in the language it is written in, in any app on Windows.</p>
+
+<h2>What's new in 1.0.2</h2>
+<ul>
+<li>The add-on now states its licence properly: every source file names the GNU General Public License version 2 or later, the full text ships inside the add-on as LICENCE.txt, and the manifest points at the published source code. Nothing about how the add-on works has changed.</li>
+</ul>
+
+<h2>What's new in 1.0.1</h2>
+<ul>
+<li>The settings page now appears in NVDA menu, Preferences, Settings, as this readme always said it would.</li>
+<li>A single character is left in the voice NVDA is already using. Typing Hindi one character at a time no longer changes the voice on every keystroke, and a stray single letter inside a sentence no longer changes it either.</li>
+<li>The symbol level can no longer be saved as the last level in the list by accident when the list has nothing selected.</li>
+</ul>
+
+<h2>What it does</h2>
+<p>Hindi text in Devanagari is read with a Hindi voice. English text is read with an English voice. When one sentence mixes both, the voice changes where the script changes.</p>
+<p>Apps that already tell NVDA which language their text is in keep working exactly as they did. This add-on adds the language for the text that says nothing, which is most of the text on a Windows machine, and puts the language back afterwards so the next thing NVDA says is unchanged.</p>
+<p>Nothing is added to what you hear: only the language of the text changes. No internet connection, no language model and no extra files are involved. Hindi and English are told apart by their letters.</p>
+
+<h2>One setting in NVDA has to be on</h2>
+<p>NVDA's own <b>automatic language switching</b>, in NVDA menu, Preferences, Settings, Speech, must be on. It is on by default. If it is off, NVDA throws away every language change, including this add-on's, so the add-on tells you once at startup and shows the switch in its own settings page.</p>
+
+<h2>What this version does not do</h2>
+<ul>
+<li>Only Hindi and English are switched between. Text in other scripts is left exactly as it is today.</li>
+<li>Hindi written in Latin letters, as many people type it, is read with the English voice, because the letters give no sign that it is Hindi.</li>
+<li>Marathi and Hindi are both written in Devanagari and cannot be told apart by letters, so Devanagari text goes to the Hindi voice.</li>
+<li>The voice for each language is chosen by the synthesizer you are using, not by this add-on. The settings page shows which Hindi and English voices your synthesizer has, so you know before you rely on it. A stock Windows may have no Hindi voice until the Hindi language and text-to-speech are added; NVDA's own eSpeak NG always has one.</li>
+</ul>
+
+<h2>Settings page</h2>
+<p>NVDA menu, Preferences, Settings, Windows Voice Router:</p>
+<ul>
+<li>Read each piece of text in the language it is written in: the add-on on or off.</li>
+<li>NVDA's automatic language switching, which this add-on needs.</li>
+<li>Fast mode, and the shortest text it will check in fast mode.</li>
+<li>Symbol level, which is NVDA's own symbol setting.</li>
+<li>Report emojis and other characters from the Unicode database, which is NVDA's own setting.</li>
+<li>Announce the language when it changes, which is NVDA's own setting.</li>
+<li>A line saying which voice is used now and whether a Hindi and an English voice exist.</li>
+<li>A button that reports the language NVDA sees in the app in front.</li>
+</ul>
+
+<h2>When something looks wrong</h2>
+<p>NVDA menu, Tools, Windows Voice Router: report the language in the app in front. It says which app you are in, whether that app tells NVDA a language, what script its text is in, which voice NVDA would use, and whether a Hindi voice exists. Read that line out when asking for help.</p>
+<p>Every failure is written to the NVDA log and never stops speech: if the add-on cannot work out a language, the text is spoken exactly as NVDA would have spoken it. NVDA menu, Tools, View log shows the details.</p>
+
+<h2>What it needs</h2>
+<p>Nothing beyond NVDA. No administrator rights, no internet connection, no file outside NVDA's own configuration, no permission to grant and no prompt to accept. Its settings live in NVDA's configuration, so they move with a portable copy and disappear with it.</p>
+
+<h2>Join our WhatsApp group</h2>
+<p>NVDA menu, Tools, Windows Voice Router: Join our WhatsApp group. It opens only when it is activated.</p>
+<h2>Licence and source</h2>
+<p>Windows Voice Router is free software under the GNU General Public License, version 2 or later. The full text ships with the add-on as LICENCE.txt. The source code is published at <a href="https://github.com/chandansingh02161-netizen/app-updates">https://github.com/chandansingh02161-netizen/app-updates</a>, in the source/windowsVoiceRouter folder.</p>
+
+</body>
+</html>

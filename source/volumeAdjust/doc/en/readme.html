@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Volume Adjust 1.1.4</title>
+</head>
+<body>
+<h1>Volume Adjust 1.1.4</h1>
+<p>An NVDA add-on that controls every volume Windows actually exposes, from any screen, with spoken feedback.</p>
+
+<h2>What's new in 1.1.4</h2>
+<ul>
+<li>The add-on now states its licence properly: every source file names the GNU General Public License version 2 or later, the full text ships inside the add-on as LICENCE.txt, and the manifest points at the published source code. Nothing about how the add-on works has changed.</li>
+</ul>
+
+<h2>What's new in 1.1.3</h2>
+<ul>
+<li>Fixed a case where a device that had just been unplugged could empty the whole list of volumes for a moment, so every volume key answered that there was nothing to control. The list now keeps its rows and leaves out only the device that would not answer.</li>
+<li>A device whose name cannot be read no longer breaks its row: the row falls back to a plain name and still reports and changes the value.</li>
+<li>The computer volume row asks Windows for the default device once per press, so a device switch in the middle of a press cannot make the spoken name and the device actually changed disagree.</li>
+<li>When a headset becomes the default device, the row it loses now says it is the computer volume now, instead of saying the device is no longer available.</li>
+<li>The notice about a row that disappeared is no longer carried into a later, unrelated press.</li>
+</ul>
+
+<h2>What's new in 1.1.2</h2>
+<ul>
+<li>The computer volume row now names the device it changes, for example "System volume, Headphones (WH-1000XM4 Stereo)", so a headset or a speaker that was just plugged in can be heard as the device the volume belongs to instead of a plain "System volume" that could be either.</li>
+<li>A device plugged in, unplugged or made the default while NVDA is running is picked up within a second. The list of volumes is rebuilt as it is used, so nothing needs restarting.</li>
+<li>If the row you were on disappears, NVDA says which one went and which row is in front now, and nothing is changed on that press. Before, the ring quietly moved to another row and the next press changed that one instead.</li>
+<li>Every other playback device has its own row, USB, wired and Bluetooth ones alike, and each row changes that device's own volume. A device whose volume Windows will not open says it is not available rather than failing.</li>
+<li>The app row now finds an app that plays through a device which is not the default one, and it is named the way the Windows volume mixer names it.</li>
+</ul>
+
+<h2>What's new in 1.1.1</h2>
+<ul>
+<li>The warning before a mute is now always heard on NVDA 2026.1 and 2026.2 as well. The add-on asked NVDA whether it was still speaking in a way that only works from 2026.3 on, so on the earlier versions it thought the voice was silent and muted at once, cutting off its own warning after the first syllable.</li>
+<li>Enter on the ring brings the sound back whenever the whole computer is muted, whatever row is in front, so the way out never depends on which row was left selected.</li>
+<li>The note that keeps NVDA from starting silent is now created in NVDA's base configuration when it is missing, instead of falling back to the profile in use. That fallback was the exact case the note exists to prevent.</li>
+<li>Check for updates now says its result aloud, and says plainly when it could not check at all, instead of claiming you have the newest version.</li>
+<li>A second mute request no longer drops one that was still waiting to be spoken, and a mute that cannot be waited for is applied rather than lost.</li>
+<li>If NVDA's own Speech settings hold a deliberate mute while the add-on also recorded a mute it made itself in version 1.0.0, the startup repair raises the speech volume. Muting NVDA's speech on purpose is better done with the ring after NVDA has started.</li>
+</ul>
+
+<h2>What's new in 1.1.0</h2>
+<ul>
+<li>Updates arrive inside the add-on. Settings, Volume Adjust shows the installed version, has a Check for updates now button, and downloads the new version only when you ask. The downloaded file is checked against the SHA-256 published with it before it is opened for installation.</li>
+<li>One automatic check a day, in the background, and one spoken notice when a new version exists. Nothing else uses the internet.</li>
+<li>Muting the NVDA speech volume can no longer swallow its own confirmation. Before, a message still waiting to be spoken could be silenced by the mute it was announcing.</li>
+<li>Unmuting the NVDA speech or sounds volume comes back to the level you had, not to 50 percent, even if the ring was rebuilt in between.</li>
+<li>The first run hint no longer speaks after the add-on has been disabled.</li>
+<li>Muting is always announced first. NVDA says "Muted. Press Enter to unmute." and only then does the sound stop, so a mute can never happen with nobody hearing about it.</li>
+<li>The ring has a last row, Mute, reached with the left and right arrows like any other row and turned on and off with Enter. It says its state whenever it is reached and whenever it is changed.</li>
+<li>M only mutes while the ring is open, that is, within a few seconds of a ring key. Pressed by accident, or with no ring in use, it does nothing but say that the ring is not open. M is never a key on its own: it is always the NVDA plus Windows chord, so a plain M does nothing anywhere.</li>
+<li>The note that keeps NVDA from starting silent is stored in NVDA's base configuration, so a profile that switches itself on cannot hide it.</li>
+</ul>
+
+<h2>Updates</h2>
+<p>NVDA menu, Preferences, Settings, Volume Adjust, Check for updates now. It reads a small version file from the public app-updates repository, and if a newer version exists, Download and install the new version fetches it, checks its size and its SHA-256 against the published values, and then opens it, so NVDA asks whether to install it. An add-on file is not signed; that published hash is the check.</p>
+
+<h2>What's new in 1.0.1</h2>
+<ul>
+<li>The settings page now appears in NVDA menu, Preferences, Settings, as this readme always said it would.</li>
+<li>The NVDA speech volume entry now appears in the ring. It was missing before, because the add-on asked the synthesizer a question it does not answer.</li>
+<li>Muting the NVDA speech volume is no longer saved. A saved mute could leave NVDA starting with no speech at all, and no way to hear the entry that would undo it. The last audible level is what is kept instead. A mute saved by version 1.0.0 is not undone automatically, because a saved zero cannot be told apart from one set on purpose in NVDA's own Speech settings, so it is left alone. If NVDA ever starts silent, NVDA plus Control plus V opens Speech settings, where the volume can be raised.</li>
+<li>The NVDA sounds volume entry is left out when NVDA is set to take its sounds volume from the speech volume, since changing it on its own does nothing.</li>
+<li>The first run hint waits for the voice to be free instead of interrupting it.</li>
+</ul>
+
+<h2>What it controls</h2>
+<ul>
+<li>The computer volume: the default playback device, which is the same volume the Windows volume keys change. The row names the device it is changing.</li>
+<li>The NVDA speech volume.</li>
+<li>The NVDA sounds volume: the beeps and other sounds NVDA itself plays.</li>
+<li>The volume of the app in front, when that app has its own audio.</li>
+<li>The microphone: the default recording device.</li>
+<li>Every other playback device, one entry each: built-in speakers, a USB or wired headset, a Bluetooth headset, HDMI.</li>
+<li>The Mute row, last in the ring: the switch that silences the whole computer at once.</li>
+</ul>
+
+<h2>Speakers, earphones and Bluetooth headsets</h2>
+<p>Nothing here has to be set up. The add-on asks Windows which playback devices are active every time the ring is built, which is at most once a second, and gives each one its own row named the way Windows names it. Changing that row changes that device's own volume, so the speakers and a headset keep separate levels, and the computer volume row always follows whichever device Windows is playing through now.</p>
+<ul>
+<li>A Bluetooth headset usually appears in Windows as two playback devices: the stereo one that carries the sound, and a hands-free one for calls. Both get a row. The hands-free one often has no volume of its own, and it then says it is not available instead of failing.</li>
+<li>Unplugging a headset, turning it off or making another device the default takes effect without restarting NVDA. If the row you were on is the one that went, NVDA says so and leaves the volumes alone on that press.</li>
+<li>The app row follows the application in front and works whether it plays through the default device or another one.</li>
+<li>NVDA's own speech can be sent to a device of its own, in NVDA menu, Preferences, Settings, Audio, Output device. If that is not the Windows default, the NVDA speech volume row and the computer volume row change different devices, which is expected.</li>
+</ul>
+<p>This device handling is tested against a stand-in for the Windows audio library, not yet on real speakers or a real headset. If a device behaves differently on your machine, NVDA menu, Tools, View log has the details.</p>
+
+<h2>Keys</h2>
+<h3>The computer volume, on the real volume keys</h3>
+<ul>
+<li>NVDA plus shift plus volume up: louder.</li>
+<li>NVDA plus shift plus volume down: quieter.</li>
+<li>NVDA plus shift plus volume mute: mute or unmute.</li>
+</ul>
+
+<h3>The volume ring</h3>
+<p>The ring moves through the volumes listed above, one at a time. NVDA says the name and the level of the volume it lands on.</p>
+<ul>
+<li>NVDA plus Windows plus right arrow: the next volume in the ring.</li>
+<li>NVDA plus Windows plus left arrow: the previous volume in the ring.</li>
+<li>NVDA plus Windows plus up arrow: make the selected volume louder.</li>
+<li>NVDA plus Windows plus down arrow: make the selected volume quieter.</li>
+<li>NVDA plus Windows plus M: mute or unmute the selected volume. It acts only while the ring is open.</li>
+<li>NVDA plus Windows plus Enter: turn the row in front on or off. On the Mute row, that mutes or unmutes the whole computer.</li>
+</ul>
+<p>The Mute row is last in the ring, after every volume. Left and right reach it like any other row, and Enter turns it on and off. It says "Mute, not muted" or "Mute, muted" when it is reached, so its state is always known before anything is pressed.</p>
+<p>On a keyboard that has media keys, NVDA plus shift plus next track and NVDA plus shift plus previous track move through the ring as well.</p>
+
+<h2>If the computer is muted and NVDA is silent</h2>
+<p>Muting the computer silences NVDA as well, so this is the way back. It works without hearing anything.</p>
+<ol>
+<li>Press NVDA plus shift plus volume mute. That key always works on the computer's own volume, wherever the ring was left, and the sound comes back at once.</li>
+<li>NVDA says "Unmuted."</li>
+</ol>
+<p>If that key does not answer, hold NVDA and Windows together and press Enter. Enter brings the sound back whenever the whole computer is muted, whatever row is in front, and it also turns the Mute row off when that is the row selected.</p>
+<p>If the NVDA speech volume itself was muted, NVDA plus Control plus V opens Speech settings, where the volume can be raised.</p>
+
+<h2>Changing the keys</h2>
+<p>Every command is listed separately in NVDA menu, Preferences, Input gestures, category Volume Adjust. Nothing is fixed.</p>
+
+<h2>Settings</h2>
+<p>NVDA menu, Preferences, Settings, Volume Adjust:</p>
+<ul>
+<li>The volume step in percent.</li>
+<li>Whether the app in front appears in the ring.</li>
+<li>Whether the microphone appears in the ring.</li>
+<li>Whether the other output devices appear in the ring.</li>
+<li>Whether NVDA sounds follow the NVDA speech volume. This is NVDA's own setting, shown here so it can be changed in one place.</li>
+<li>Whether to explain the keys again at the next NVDA start.</li>
+<li>The installed version, Check for updates now, and Download and install the new version.</li>
+</ul>
+
+<h2>What it needs</h2>
+<p>Nothing beyond NVDA itself. No administrator rights, no file outside NVDA's own configuration. The internet is used only by the update check: once a day in the background, and whenever Check for updates now is pressed. There is no permission to grant and no prompt to accept. Everything it saves lives in NVDA's settings, so it moves with a portable copy of NVDA and disappears with it.</p>
+
+<h2>Not the Volume Adjustment add-on</h2>
+<p>This is not the Volume Adjustment add-on, which is a different add-on by a different author with its own keys. Both can be installed at the same time. If one of our keys is already used by another add-on, Volume Adjust says so once at startup and the key can be changed in Input gestures.</p>
+
+<h2>When something goes wrong</h2>
+<p>A failed press is spoken as a short message and never leaves a volume half changed. The detail is written to the NVDA log: NVDA menu, Tools, View log.</p>
+<p>Some behaviour depends on the machine, not on the add-on. A keyboard that keeps its volume keys inside its own firmware, a Bluetooth headset that changes volume in the headset, or an app that plays no sound yet can mean a key does nothing or a volume is reported as unavailable.</p>
+
+<h2>Join our WhatsApp group</h2>
+<p>NVDA menu, Tools, Volume Adjust: Join our WhatsApp group. It opens only when it is activated.</p>
+<h2>Licence and source</h2>
+<p>Volume Adjust is free software under the GNU General Public License, version 2 or later. The full text ships with the add-on as LICENCE.txt. The source code is published at <a href="https://github.com/chandansingh02161-netizen/app-updates">https://github.com/chandansingh02161-netizen/app-updates</a>, in the source/volumeAdjust folder.</p>
+
+</body>
+</html>

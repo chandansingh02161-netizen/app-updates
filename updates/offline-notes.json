@@ -1,12 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.7/Notes-v1.7.apk",
-  "sha256": "13a2f24632ef86b784fde22a49a045b8dd5d0faaaab621778df3cad7f15aee6f",
-  "sizeBytes": 141692,
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.8/Notes-v1.8.apk",
+  "sha256": "4d9147431e93e19c52f8b0ebbe7dca09031961265649941ad8d4de5e4f216ca1",
+  "sizeBytes": 152008,
   "minVersionCode": 1,
   "certSha256": "928049a5d427f01968e8c45942dd0253cb42c49738ca9464ce200e9f99dccabf",
-  "changelogEn": "The app is now called Notes. Only the name changed: the launcher label, the window title and the update notifications say Notes. The package name is unchanged, so this installs over the previous version and your notes, recordings and settings stay as they are. The backup folder on the phone is still Documents/OfflineNotes, so existing backups keep working. If you are updating from 1.5 or earlier, this version also adds the What's new section in Settings.",
-  "changelogHi": "ऐप का नाम अब \"Notes\" है। सिर्फ़ नाम बदला है: लॉन्चर पर नाम, विंडो का शीर्षक और अपडेट की सूचनाएँ अब Notes कहती हैं। पैकेज का नाम नहीं बदला, इसलिए यह पिछले संस्करण के ऊपर सीधे इंस्टॉल होगा और आपके नोट, रिकॉर्डिंग और सेटिंग्स वैसे ही रहेंगे। फ़ोन में बैकअप फ़ोल्डर अब भी Documents/OfflineNotes है, इसलिए पुराने बैकअप चलते रहेंगे। अगर आप 1.5 या उससे पुराने संस्करण से अपडेट कर रहे हैं, तो इस संस्करण में सेटिंग्स का \"नया क्या है\" भाग भी मिलेगा।",
-  "publishedAt": "2026-12-12"
+  "changelogEn": "The updater no longer hangs on a download that never starts. If the file does not begin arriving, or stops partway, it waits, then tries one more address before giving up, and it keeps watching the download even if you leave the app. If nothing arrives for three minutes it stops and tells you, and if the phone is waiting for a network it gives it ten minutes first. It no longer sits at 0 percent: it says Starting download or Waiting for network, and shows a percentage only once the size is known. If the download fails, it says why in plain words, such as no internet connection, Wi-Fi only, not enough space, or the server did not send the file. Notes, recordings, backups and settings are unchanged.",
+  "changelogHi": "अपडेट डाउनलोड अब ऐसी फ़ाइल पर अटकता नहीं जो शुरू ही न हो। अगर फ़ाइल आनी शुरू नहीं होती, या बीच में रुक जाती है, तो ऐप इंतज़ार करके एक और पते से कोशिश करता है, और उसके बाद ही हार मानता है। ऐप बंद करके जाने पर भी वह डाउनलोड पर नज़र रखता है। अगर तीन मिनट तक कुछ भी न आए, तो वह रुककर आपको बता देता है, और अगर फ़ोन नेटवर्क का इंतज़ार कर रहा हो तो वह पहले दस मिनट देता है। अब वह 0 प्रतिशत पर नहीं बैठा रहता: वह लिखता है \"डाउनलोड शुरू हो रहा है\" या \"नेटवर्क का इंतज़ार\", और प्रतिशत तभी दिखाता है जब फ़ाइल का आकार पता हो। अगर डाउनलोड न हो पाए, तो वह सीधे शब्दों में कारण बताता है, जैसे इंटरनेट कनेक्शन नहीं है, सिर्फ़ वाई-फ़ाई की अनुमति है, जगह कम है, या सर्वर ने फ़ाइल नहीं भेजी। नोट, रिकॉर्डिंग, बैकअप और सेटिंग्स में कुछ नहीं बदला।",
+  "publishedAt": "2026-12-12",
+  "apkUrlFallback": "https://raw.githubusercontent.com/chandansingh02161-netizen/app-updates/main/apk/Notes-v1.8.apk"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.6/OfflineNotes-v1.6.apk",
-  "sha256": "a8923b6fdea6009fd92289317673c6f693a4318e615a60262e38d937aaebd3e9",
-  "sizeBytes": 141400,
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/offline-notes-v1.7/Notes-v1.7.apk",
+  "sha256": "13a2f24632ef86b784fde22a49a045b8dd5d0faaaab621778df3cad7f15aee6f",
+  "sizeBytes": 141692,
   "minVersionCode": 1,
   "certSha256": "928049a5d427f01968e8c45942dd0253cb42c49738ca9464ce200e9f99dccabf",
-  "changelogEn": "Settings now has a What's new section. It shows the changes of the latest version, under a heading with the version name and code. It follows the app language, English or Hindi. Nothing else changed.",
-  "changelogHi": "सेटिंग्स में अब \"नया क्या है\" का एक भाग है। इसमें नवीनतम संस्करण के बदलाव दिखते हैं, शीर्षक में संस्करण का नाम और कोड होता है। यह ऐप की भाषा, English या हिंदी, के अनुसार चलता है। बाकी कुछ नहीं बदला।",
-  "publishedAt": "2026-12-07"
+  "changelogEn": "The app is now called Notes. Only the name changed: the launcher label, the window title and the update notifications say Notes. The package name is unchanged, so this installs over the previous version and your notes, recordings and settings stay as they are. The backup folder on the phone is still Documents/OfflineNotes, so existing backups keep working. If you are updating from 1.5 or earlier, this version also adds the What's new section in Settings.",
+  "changelogHi": "ऐप का नाम अब \"Notes\" है। सिर्फ़ नाम बदला है: लॉन्चर पर नाम, विंडो का शीर्षक और अपडेट की सूचनाएँ अब Notes कहती हैं। पैकेज का नाम नहीं बदला, इसलिए यह पिछले संस्करण के ऊपर सीधे इंस्टॉल होगा और आपके नोट, रिकॉर्डिंग और सेटिंग्स वैसे ही रहेंगे। फ़ोन में बैकअप फ़ोल्डर अब भी Documents/OfflineNotes है, इसलिए पुराने बैकअप चलते रहेंगे। अगर आप 1.5 या उससे पुराने संस्करण से अपडेट कर रहे हैं, तो इस संस्करण में सेटिंग्स का \"नया क्या है\" भाग भी मिलेगा।",
+  "publishedAt": "2026-12-12"
 }

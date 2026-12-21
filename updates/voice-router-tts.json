@@ -1,12 +1,12 @@
 {
- "versionCode": 41,
- "versionName": "2.26",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.26/VoiceRouterTTS-2.26.apk",
- "sha256": "1ab8cb19a55bbc08b3bfa7abed3f03b3ea036e82aa72cd8726845538b4cc8333",
- "sizeBytes": 158408,
+ "versionCode": 42,
+ "versionName": "2.27",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.27/VoiceRouterTTS-2.27.apk",
+ "sha256": "2c93d252e1e48d6226f6ac0aa857487b3b4043817aaff773cb6a5ec390621ec0",
+ "sizeBytes": 159712,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Bypass speech now uses a temporary audio file instead of a pipe, so each sentence is not made twice and the first words arrive sooner. If the speech engine gives no sound within four seconds, the item is ended instead of leaving you waiting, and the normal route takes the next one. The log now says, for each sentence, which path produced the audio, and a sentence that Android was already told about is finished properly instead of being started a second time. Not tested on the phone: bypass speech itself and the update from 2.25 to 2.26.",
- "changelogHi": "Bypass speech ab pipe ki jagah temporary audio file use karta hai, isliye har vaakya do baar nahi banta aur pehle shabd jaldi aate hain. Agar speech engine chaar second tak koi awaaz na de, woh vaakya wahi khatam kar diya jata hai, taaki aap intezaar mein na rahein, aur agla vaakya normal raaste se chalta hai. Log ab har vaakya ke liye batata hai ki awaaz kis raaste se aayi, aur jis vaakya ke baare mein Android ko pehle hi bata diya gaya ho woh theek se khatam hota hai, dobara shuru nahi hota. Phone par test nahi hua: bypass speech khud, aur 2.25 se 2.26 ka update.",
+ "changelogEn": "Bypass speech now keeps the phone speaker ready for up to one and a half seconds after each sentence, so the next sentence starts sooner instead of waking the speaker from cold. The audio track uses a smaller buffer, and the bypass log now shows the sample rate, the time from play to the first write and from the first write to the speaker moving. If a sentence cannot be played on the phone speaker, it is now finished through Android so it is heard on the normal output instead of being lost. The log also names the reason when a sentence does not arrive: abandoned by the watchdog, cancelled before the first write, or ended after start. Not tested on the phone: the shorter start, and the update from 2.26 to 2.27.",
+ "changelogHi": "Bypass speech ab har vaakya ke baad dedh second tak phone speaker ko taiyar rakhta hai, isliye agla vaakya jaldi shuru hota hai, speaker ko thande se jagana nahi padta. Audio track ka buffer chhota hai, aur bypass log ab sample rate, play se pehle write tak ka samay aur pehle write se speaker chalne tak ka samay dikhata hai. Agar koi vaakya phone speaker par nahi baj sakta, to ab woh Android ke through poora hota hai, taaki awaaz normal output par sunai de aur gum na ho. Log ab yeh bhi batata hai ki vaakya kyun nahi aaya: watchdog ne chhoda, pehle write se pehle cancel hua, ya start ke baad khatam hua. Phone par test nahi hua: tez shuruaat, aur 2.26 se 2.27 ka update.",
  "publishedAt": "2026-12-21"
 }

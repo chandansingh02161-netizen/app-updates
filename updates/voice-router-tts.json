@@ -1,12 +1,12 @@
 {
- "versionCode": 40,
- "versionName": "2.25",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.25/VoiceRouterTTS-2.25.apk",
- "sha256": "c32ba279b877bc8d0c85aa90f38300d7ce31bc6ef054ced42b134175c118af3a",
- "sizeBytes": 157976,
+ "versionCode": 41,
+ "versionName": "2.26",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.26/VoiceRouterTTS-2.26.apk",
+ "sha256": "1ab8cb19a55bbc08b3bfa7abed3f03b3ea036e82aa72cd8726845538b4cc8333",
+ "sizeBytes": 158408,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "This build only corrects how bypass speech is described. The app now says what it really does: with bypass speech on and a Bluetooth audio device connected, the app makes the speech itself and plays it on the phone speaker, while music and videos stay on Bluetooth. If Android refuses the phone speaker, the app says so and the sound goes wherever Android sends it, so speech is never lost. Nothing else changed. Not tested on the phone: the bypass speech itself and the update from 2.22 to 2.25.",
- "changelogHi": "Yeh build sirf bypass speech ka vivaran theek karta hai. App ab wahi batati hai jo woh asal mein karti hai: bypass speech on hone par aur Bluetooth audio juda hone par app khud awaaz banati hai aur phone speaker par bajati hai, jabki music aur video Bluetooth par chalte rehte hain. Agar Android phone speaker na de, app saaf batati hai aur awaaz wahan jaati hai jahan Android bhejta hai, isliye awaaz kabhi gum nahi hoti. Aur kuch nahi badla. Phone par test nahi hua: bypass speech khud, aur 2.22 se 2.25 ka update.",
+ "changelogEn": "Bypass speech now uses a temporary audio file instead of a pipe, so each sentence is not made twice and the first words arrive sooner. If the speech engine gives no sound within four seconds, the item is ended instead of leaving you waiting, and the normal route takes the next one. The log now says, for each sentence, which path produced the audio, and a sentence that Android was already told about is finished properly instead of being started a second time. Not tested on the phone: bypass speech itself and the update from 2.25 to 2.26.",
+ "changelogHi": "Bypass speech ab pipe ki jagah temporary audio file use karta hai, isliye har vaakya do baar nahi banta aur pehle shabd jaldi aate hain. Agar speech engine chaar second tak koi awaaz na de, woh vaakya wahi khatam kar diya jata hai, taaki aap intezaar mein na rahein, aur agla vaakya normal raaste se chalta hai. Log ab har vaakya ke liye batata hai ki awaaz kis raaste se aayi, aur jis vaakya ke baare mein Android ko pehle hi bata diya gaya ho woh theek se khatam hota hai, dobara shuru nahi hota. Phone par test nahi hua: bypass speech khud, aur 2.25 se 2.26 ka update.",
  "publishedAt": "2026-12-21"
 }

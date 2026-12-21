@@ -1,12 +1,12 @@
 {
- "versionCode": 37,
- "versionName": "2.22",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.22/VoiceRouterTTS-2.22.apk",
- "sha256": "221add047fc3695b352a0987197dfc91208642c4cabeb177fab4cc96e20cef3f",
- "sizeBytes": 149688,
+ "versionCode": 40,
+ "versionName": "2.25",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.25/VoiceRouterTTS-2.25.apk",
+ "sha256": "c32ba279b877bc8d0c85aa90f38300d7ce31bc6ef054ced42b134175c118af3a",
+ "sizeBytes": 157976,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Update checks now use GitHub's API, which shows a new release within about a minute instead of up to 5 minutes. If GitHub's check limit is reached, the app uses the older source and says the answer can be up to 5 minutes old. Nothing else changed. Not tested on the phone: the update from 2.21 to 2.22 and the rate-limit sentence with TalkBack.",
- "changelogHi": "Update check ab GitHub ke API se hota hai, isliye nayi release lagbhag ek minute mein dikhti hai (pehle 5 minute tak lag sakte the). Agar GitHub ki check limit khatam ho jaye to app purana source use karti hai aur batati hai ki jawab 5 minute purana ho sakta hai. Aur kuch nahi badla. Phone par test nahi hua: 2.21 se 2.22 update aur rate-limit wala sentence TalkBack ke saath.",
- "publishedAt": "2026-12-07"
+ "changelogEn": "This build only corrects how bypass speech is described. The app now says what it really does: with bypass speech on and a Bluetooth audio device connected, the app makes the speech itself and plays it on the phone speaker, while music and videos stay on Bluetooth. If Android refuses the phone speaker, the app says so and the sound goes wherever Android sends it, so speech is never lost. Nothing else changed. Not tested on the phone: the bypass speech itself and the update from 2.22 to 2.25.",
+ "changelogHi": "Yeh build sirf bypass speech ka vivaran theek karta hai. App ab wahi batati hai jo woh asal mein karti hai: bypass speech on hone par aur Bluetooth audio juda hone par app khud awaaz banati hai aur phone speaker par bajati hai, jabki music aur video Bluetooth par chalte rehte hain. Agar Android phone speaker na de, app saaf batati hai aur awaaz wahan jaati hai jahan Android bhejta hai, isliye awaaz kabhi gum nahi hoti. Aur kuch nahi badla. Phone par test nahi hua: bypass speech khud, aur 2.22 se 2.25 ka update.",
+ "publishedAt": "2026-12-21"
 }

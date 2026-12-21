@@ -1,12 +1,12 @@
 {
- "versionCode": 37,
- "versionName": "2.22",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.22/VoiceRouterTTS-2.22.apk",
- "sha256": "221add047fc3695b352a0987197dfc91208642c4cabeb177fab4cc96e20cef3f",
- "sizeBytes": 149688,
+ "versionCode": 38,
+ "versionName": "2.23",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.23/VoiceRouterTTS-2.23.apk",
+ "sha256": "079a2c14d25c59e7890d37b2cd7c6b5e5002ea2a3e379bfb98673c00f6ae6769",
+ "sizeBytes": 157360,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Update checks now use GitHub's API, which shows a new release within about a minute instead of up to 5 minutes. If GitHub's check limit is reached, the app uses the older source and says the answer can be up to 5 minutes old. Nothing else changed. Not tested on the phone: the update from 2.21 to 2.22 and the rate-limit sentence with TalkBack.",
- "changelogHi": "Update check ab GitHub ke API se hota hai, isliye nayi release lagbhag ek minute mein dikhti hai (pehle 5 minute tak lag sakte the). Agar GitHub ki check limit khatam ho jaye to app purana source use karti hai aur batati hai ki jawab 5 minute purana ho sakta hai. Aur kuch nahi badla. Phone par test nahi hua: 2.21 se 2.22 update aur rate-limit wala sentence TalkBack ke saath.",
- "publishedAt": "2026-12-07"
+ "changelogEn": "Bypass speech now uses the method Easy Voice uses: while a Bluetooth audio device is connected, the app holds the phone speaker for the accessibility audio stream and asks Android for the phone speaker as the communication device, so the screen reader voice can come from the phone speaker while music and videos stay on Bluetooth. The bypass log now records, for every sentence, what Android was asked for and where the sound really went. Fixed: the log line that shows the system speech engine always said \"not set\", because it read a settings key that does not exist. Not tested on the phone: whether Samsung honours the speaker request, and the update from 2.22 to 2.23.",
+ "changelogHi": "Bypass speech ab wahi tareeka use karta hai jo Easy Voice use karti hai: jab Bluetooth audio juda ho, app phone speaker ko accessibility audio stream ke liye pakde rakhti hai aur Android se phone speaker communication device ke roop mein maangti hai, taaki screen reader ki awaaz phone speaker se aa sake aur music aur video Bluetooth par chalein. Bypass log ab har vaakya ke liye likhta hai ki Android se kya maanga gaya aur awaaz asal mein kahan gayi. Theek kiya: system speech engine dikhane wali log line hamesha \"not set\" kehti thi, kyunki woh ek aisi settings key padh rahi thi jo hoti hi nahi. Phone par test nahi hua: Samsung speaker request maanta hai ya nahi, aur 2.22 se 2.23 ka update.",
+ "publishedAt": "2026-12-21"
 }

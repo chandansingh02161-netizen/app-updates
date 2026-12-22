@@ -1,12 +1,12 @@
 {
- "versionCode": 49,
- "versionName": "2.34",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.34/VoiceRouterTTS-2.34-80c9efe3.apk",
- "sha256": "65771f9785fe71ce4bded96dac027835ac1d1b5922c7732e1a268a09aa6d0ea0",
- "sizeBytes": 175832,
+ "versionCode": 51,
+ "versionName": "2.36",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.36/VoiceRouterTTS-2.36-322d3654.apk",
+ "sha256": "8b707cdef600a475955fcb42fec708ebcf46a3ef9aada79b3328e5497b6f99b7",
+ "sizeBytes": 177140,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "The app can now show you how it is being used with the battery, at the top of the Log tab, without you sending anything. It shows how long bypass speech kept the phone speaker ready, how many audio sessions there were with the average and the longest, how long the background service ran, how much processor time the app itself used, how many sentences it spoke and how much speech that was, plus a line for each day. Every number is a time, not a battery percentage. Reset starts the count again from now and deletes nothing. It cannot show the app's share in mAh, or what the Bluetooth and audio systems cost, because no app can see those; the phone's own total is in Settings, Battery, Battery usage. Not tested on the phone: this build.",
- "changelogHi": "Ab app bata sakta hai ki battery ke saath iska istemaal kaisa raha, Log tab par sabse upar, bina aapko kuch bheje. Yeh dikhata hai ki bypass speech ne phone speaker ko kitni der taiyar rakha, kitne audio session the aur unka average aur sabse lamba kitna tha, background service kitni der chali, app ne khud kitna processor samay liya, kitne vaakya bole aur kitni der ki awaaz hui, aur har din ke liye ek line. Har number samay hai, battery ka percentage nahi. Reset se ginti abhi se phir shuru hoti hai aur kuch mitta nahi. Yeh nahi bata sakta ki app ka hissa mAh mein kitna hai, ya Bluetooth aur audio system ka kharch kitna hai, kyunki koi app yeh dekh nahi sakta; phone ka apna total Settings, Battery, Battery usage mein hai. Phone par test nahi hua: yeh build.",
+ "changelogEn": "Four fixes to the battery section on the Log tab. A request is now counted as having made sound when the speech engine played it, which is the normal case on this phone, so the count and the speech time can no longer contradict each other; when the engine plays, the section says the length is measured from the start to the end of the sentence. When nothing made sound, the section says only that, instead of a count of zero next to a claim of silence. The repeated phrase for very short times is gone, so a short span reads plainly. And Reset now speaks once instead of twice. Not tested on the phone: this build.",
+ "changelogHi": "Log tab ke battery section mein chaar sudhaar. Ab request tabhi ginti mein aati hai jab uski awaaz bani, aur jab awaaz speech engine ne khud bajai ho, jaisa is phone par hota hai, to section batata hai ki lambai shuru se ant tak ke samay se naapi gayi hai; isliye ginti aur awaaz ka samay ek doosre ke khilaf nahi ho sakte. Jab kuch bhi awaaz na bane, section sirf yahi batata hai, shunya ginti ke saath chup rehne ka dava nahi. Bahut chhote samay ke liye baar baar wahi vaakya hata diya gaya hai. Aur Reset ab ek hi baar bolta hai, do baar nahi. Phone par test nahi hua: yeh build.",
  "publishedAt": "2026-12-22"
 }

@@ -1,12 +1,12 @@
 {
- "versionCode": 51,
- "versionName": "2.36",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.36/VoiceRouterTTS-2.36-322d3654.apk",
- "sha256": "8b707cdef600a475955fcb42fec708ebcf46a3ef9aada79b3328e5497b6f99b7",
- "sizeBytes": 177140,
+ "versionCode": 54,
+ "versionName": "2.39",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.39/VoiceRouterTTS-2.39-056c7272.apk",
+ "sha256": "1b6b25c84853c2768dce8f18f547c60ea0d5fc32cef483f76912e9291c8382cd",
+ "sizeBytes": 178500,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Four fixes to the battery section on the Log tab. A request is now counted as having made sound when the speech engine played it, which is the normal case on this phone, so the count and the speech time can no longer contradict each other; when the engine plays, the section says the length is measured from the start to the end of the sentence. When nothing made sound, the section says only that, instead of a count of zero next to a claim of silence. The repeated phrase for very short times is gone, so a short span reads plainly. And Reset now speaks once instead of twice. Not tested on the phone: this build.",
- "changelogHi": "Log tab ke battery section mein chaar sudhaar. Ab request tabhi ginti mein aati hai jab uski awaaz bani, aur jab awaaz speech engine ne khud bajai ho, jaisa is phone par hota hai, to section batata hai ki lambai shuru se ant tak ke samay se naapi gayi hai; isliye ginti aur awaaz ka samay ek doosre ke khilaf nahi ho sakte. Jab kuch bhi awaaz na bane, section sirf yahi batata hai, shunya ginti ke saath chup rehne ka dava nahi. Bahut chhote samay ke liye baar baar wahi vaakya hata diya gaya hai. Aur Reset ab ek hi baar bolta hai, do baar nahi. Phone par test nahi hua: yeh build.",
+ "changelogEn": "The voice for the next part of a sentence is now prepared while the previous part is still playing, so the next part starts sooner. In the battery section on the Log tab, a request that was stopped after it had already begun speaking is counted with the length it played, instead of being counted as a request that made no sound. And the log now says plainly why a sentence stopped: either Android stopped it, or the next sentence replaced it. Not tested on the phone: this build.",
+ "changelogHi": "Vaakya ke agle hisse ki awaaz ab pichhle hisse ke bajte hue taiyaar ki jaati hai, isliye agla hissa jaldi shuru hota hai. Log tab ke battery section mein, jo request bolna shuru kar chuki thi aur phir ruk gayi, ab usme bajaye gaye samay ke saath ginti mein aati hai, 'koi awaaz nahi bani' ke roop mein nahi. Aur log ab saaf batata hai ki vaakya kyun ruka: ya Android ne roka, ya agle vaakya ne use badal diya. Phone par test nahi hua: yeh build.",
  "publishedAt": "2026-12-22"
 }

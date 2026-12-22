@@ -1,9 +1,9 @@
 {
-  "versionName": "2.0.2",
-  "addonUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/multi-voice-router-v2.0.2/MultiVoiceRouter-2.0.2.nvda-addon",
-  "sha256": "e5e77a71824d533a61d2e5b1fc232255eb41cf795e4ac0176cf2d5c4478069de",
-  "sizeBytes": 29143,
-  "changelogEn": "The add-on now states its licence properly. Every source file names the GNU General Public License version 2 or later, the full text ships inside the add-on as LICENCE.txt, the manifest points at the published source code, and the readme says where the source lives. Nothing about how the add-on works has changed.",
-  "changelogHi": "add-on अब अपना लाइसेंस ठीक से बताता है। हर सोर्स फ़ाइल में GNU General Public License version 2 or later लिखा है, पूरा पाठ LICENCE.txt में add-on के साथ आता है, manifest प्रकाशित सोर्स कोड की ओर इशारा करता है, और readme बताता है कि सोर्स कहाँ है। काम करने के तरीक़े में कुछ नहीं बदला।",
-  "publishedAt": "2026-12-10"
+ "versionName": "2.0.3",
+ "addonUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/multi-voice-router-v2.0.3/MultiVoiceRouter-2.0.3.nvda-addon",
+ "sha256": "47855f182d7dce8da9044df63a44a083d7065fc369814cfa0afc35a364a3261b",
+ "sizeBytes": 29225,
+ "changelogEn": "Fixed a fault that could leave speech muted after a restart, so NVDA could come up silent. Also fixed the settings page, which failed to open because NVDA renamed the module it lives in. Nothing else has changed.",
+ "changelogHi": "एक खराबी ठीक की जिससे आवाज़ mute रह सकती थी और restart के बाद NVDA बिना आवाज़ खुल सकता था। settings पेज भी ठीक किया, जो NVDA के module का नाम बदलने से नहीं खुलता था। बाकी कुछ नहीं बदला।",
+ "publishedAt": "2026-12-22"
 }

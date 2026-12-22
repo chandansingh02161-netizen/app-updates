@@ -1,12 +1,12 @@
 {
- "versionCode": 26,
- "versionName": "1.21",
- "apkUrl": "https://raw.githubusercontent.com/chandansingh02161-netizen/app-updates/main/apk/Stow-1.21-arm64.apk",
- "sha256": "dd361d39d4b338adf30aedcb70e78f4c848d625d40e136dbf8789e13b608e89a",
- "sizeBytes": 33623127,
+ "versionCode": 30,
+ "versionName": "1.25",
+ "apkUrl": "https://raw.githubusercontent.com/chandansingh02161-netizen/app-updates/main/apk/Stow-1.25-arm64.apk",
+ "sha256": "2a4d001f0988c7ffaa2f0220be33cc0b32c7662a4b7347d78165b8f5334846f9",
+ "sizeBytes": 33638879,
  "minVersionCode": 1,
  "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
- "changelogEn": "The app is now called Stow. The name on your home screen and inside the app is Stow; your downloads, settings and updates carry over as before. The WhatsApp group link has been removed from the About screen. If you are still on 1.19, this build also brings the 1.20 fix for a JavaScript runtime problem that could make a YouTube download stall before it started.",
- "changelogHi": "ऐप का नाम अब Stow है। होम स्क्रीन पर और ऐप के अंदर नाम Stow दिखता है। आपकी पुरानी डाउनलोड फ़ाइलें, सेटिंग्स और अपडेट पहले की तरह काम करते रहेंगे। About स्क्रीन से WhatsApp ग्रुप का लिंक हटा दिया गया है। अगर आप अभी भी 1.19 पर हैं, तो इस बिल्ड में 1.20 वाला JavaScript रनटाइम सुधार भी शामिल है।",
- "publishedAt": "2026-12-13T06:21:40Z"
+ "changelogEn": "The download engine is updated to yt-dlp 2026.12.12. One new site extractor is added (spwn), and the engine files for bilibili, patreon, xhamster, urplay, tv4, nrl and canalalpha are updated. The YouTube engine files changed in this release as well, inside yt-dlp's own YouTube code; Instagram is unchanged. Nothing else in the app changed.",
+ "changelogHi": "डाउनलोड इंजन अब yt-dlp 2026.12.12 पर है। एक नई साइट जुड़ी है (spwn), और bilibili, patreon, xhamster, urplay, tv4, nrl तथा canalalpha की इंजन फ़ाइलें अपडेट हुई हैं। इस वर्ज़न में YouTube की इंजन फ़ाइलें भी बदली हैं, yt-dlp के अपने YouTube कोड में; Instagram में कुछ नहीं बदला। ऐप में इसके अलावा कुछ नहीं बदला।",
+ "publishedAt": "2026-12-22T05:19:33Z"
 }

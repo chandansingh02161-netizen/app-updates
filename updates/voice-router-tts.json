@@ -1,12 +1,12 @@
 {
- "versionCode": 63,
- "versionName": "2.48",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.48/VoiceRouterTTS-2.48-cc7c30d5.apk",
- "sha256": "7e533dec92b85613744ceb91b90c34ea7f78dd3eee08f631e86ceba61dcb7450",
- "sizeBytes": 198180,
+ "versionCode": 64,
+ "versionName": "2.49",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.49/VoiceRouterTTS-2.49-6b5f98db.apk",
+ "sha256": "a8ace873549fc19859de6b5e7fdefdbff5ef7c70138b8e61969f1b351ceac266",
+ "sizeBytes": 198964,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.48. The Log tab now opens by telling you which speech engine Android is set to use, in the name Android shows you, and when this app was last asked to speak; when it is not this app it says so on the first line. Under that are the request counters, in the same words as in the shared log, because both are built from one place. Measure now no longer closes the app: the whole measurement is protected, and if it fails the page says what went wrong and the reason is written in the log. Every button on the Log tab and the Mode tab is protected the same way. The app also writes a line when its speech service starts, so a service that is running but never asked to speak is visible. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.48। लॉग टैब अब सबसे पहले बताता है कि एंड्रॉयड किस स्पीच इंजन से बोलने को कहा गया है, उसी नाम से जो एंड्रॉयड दिखाता है, और इस ऐप से आखिरी बार कब बोलने को कहा गया; जब यह ऐप नहीं हो, तो पहली पंक्ति में यही लिखा होता है। उसके नीचे अनुरोधों की गिनती है, साझा लॉग जैसे शब्दों में। मेज़र नाउ अब ऐप को बंद नहीं करता; अगर नाप विफल हो, तो पेज बताता है क्या गलत हुआ और कारण लॉग में लिखा जाता है। लॉग और मोड टैब का हर बटन इसी तरह सुरक्षित है। स्पीच सेवा शुरू होने पर भी एक पंक्ति लिखी जाती है। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.49. The Log tab and the App tab now say when Android is set to speak with another engine, naming it, so it is clear at a glance whether this app is the one speaking. When Google TTS is the engine you chose for a language, the log no longer calls it the backup and no longer says your choice failed; it says your chosen engine spoke. When a language really does fall back, the line now gives the reason in words: the engine could not be readied, it has no voice for that language, it refused the speak call, it reported an error before any audio, or it started and produced no audio. The Voices tab shows that reason for the language it happened in, in one sentence, and the sentence clears itself the next time that engine speaks that language successfully. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.49। लॉग टैब और ऐप टैब अब बताते हैं कि एंड्रॉयड किस दूसरे इंजन से बोलने को कहा गया है, उसका नाम लेकर, ताकि तुरंत पता चले कि यह ऐप बोल रहा है या नहीं। जब किसी भाषा के लिए आपका चुना इंजन Google TTS है, तो लॉग उसे बैकअप नहीं कहता और नहीं कहता कि आपका चुना इंजन विफल हुआ; वह कहता है कि आपका चुना इंजन बोला। जब वाकई में बैकअप काम करता है, तो पंक्ति अब कारण शब्दों में बताती है। वॉइस टैब उस भाषा के लिए यह कारण एक वाक्य में दिखाता है, और वह वाक्य अगली बार उस इंजन के सफल होने पर अपने आप हट जाता है। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

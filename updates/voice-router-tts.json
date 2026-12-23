@@ -1,12 +1,12 @@
 {
- "versionCode": 59,
- "versionName": "2.44",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.44/VoiceRouterTTS-2.44-5adb6daf.apk",
- "sha256": "113aebc10d89d0a09beca8b676f62063b138a34e9623d24f7be1b724075804e3",
- "sizeBytes": 191776,
+ "versionCode": 60,
+ "versionName": "2.45",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.45/VoiceRouterTTS-2.45-d6c60dc1.apk",
+ "sha256": "181dd91f55e1a91ffbffc73875c914cea040a505b25a63623ef810c829c0d37b",
+ "sizeBytes": 191928,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.44. The version and a Check for updates button now sit in a bar at the top of the screen, above the tabs and outside them, so one swipe from the top of any tab reaches them. The button in Advanced that only pointed to the App tab is gone, and the App tab keeps the update settings. The Join our WhatsApp group button is removed from About. Log sharing still opens WhatsApp when you choose to share a log, because that is how logs reach us; tell us if you want that gone too. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.44। अब संस्करण और जाँच का बटन स्क्रीन के सबसे ऊपर एक पट्टी में हैं, टैब के ऊपर और टैब से बाहर, इसलिए किसी भी टैब से एक स्वाइप में वे मिल जाते हैं। एडवांस्ड टैब में जो बटन सिर्फ़ ऐप टैब की ओर इशारा करता था, वह हटा दिया गया है, और ऐप टैब में अपडेट की सेटिंग्स पहले की तरह हैं। हमारे व्हाट्सएप ग्रुप से जुड़ने का बटन अब बारे में टैब में नहीं है। लॉग भेजते समय व्हाट्सएप अब भी खुलता है, क्योंकि लॉग हम तक इसी तरह पहुँचते हैं; अगर वह भी हटाना हो तो बताइए। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.45. The version and the Check for updates button are now the first thing on every tab, just above that tab's heading, so one backward swipe from a heading reaches them and one forward swipe from the start of a tab. The check button now says what a press will do: check, cancel a download, or install a ready update. The About text now says logs go to WhatsApp only when you press Share log on the Log tab. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.45। संस्करण और जाँच का बटन अब हर टैब पर सबसे पहले हैं, उस टैब के शीर्षक से ठीक ऊपर, इसलिए शीर्षक से एक पीछे का स्वाइप उन तक पहुँचता है और टैब के आरंभ से एक आगे का स्वाइप। जाँच का बटन अब बताता है कि दबाने पर क्या होगा: जाँच, डाउनलोड रद्द, या तैयार अपडेट इंस्टॉल। बारे में टैब का पाठ अब कहता है कि लॉग व्हाट्सएप पर सिर्फ़ तब जाते हैं जब आप लॉग टैब पर लॉग भेजें दबाते हैं। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

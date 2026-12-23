@@ -1,12 +1,12 @@
 {
- "versionCode": 68,
- "versionName": "2.53",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.53/VoiceRouterTTS-2.53-611a9102.apk",
- "sha256": "f3384ca8915b28b24aed1bce1da008c7a33517af9d7fab5ce2e69648e53b525f",
- "sizeBytes": 199508,
+ "versionCode": 69,
+ "versionName": "2.54",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.54/VoiceRouterTTS-2.54-dc47989e.apk",
+ "sha256": "3785a1a2022536d8d53b46f87348150d6016b1b5d5c70f43d590613cba09b546",
+ "sizeBytes": 199556,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.53. When a language falls back because the engine you chose did not speak, the reason shown is always that engine's own reason, never the reason from the Google TTS attempt that came after it. The three cases that had no reason before now have one: it refused the request, it did not answer in time, it failed. Nothing else in the app changed. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.53। जब कोई भाषा बैकअप पर जाती है क्योंकि आपके चुने इंजन ने नहीं बोला, तो दिखाया गया कारण हमेशा उसी इंजन का होता है, उसके बाद हुए Google TTS प्रयास का नहीं। जिन तीन स्थितियों में पहले कारण नहीं था, अब उनका कारण है: उसने अनुरोध ठुकराया, उसने समय पर जवाब नहीं दिया, वह विफल हुआ। ऐप में और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.54. If you chose an engine for a language and it could not be started, the Voices tab now says so, with the reason, instead of staying quiet because no usable engine was found at that moment. Nothing else in the app changed. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.54। अगर आपने किसी भाषा के लिए इंजन चुना है और वह शुरू नहीं हो सका, तो वॉइस टैब अब यह बताता है, कारण के साथ, चुप रहने के बजाय। ऐप में और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

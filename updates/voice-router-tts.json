@@ -1,12 +1,12 @@
 {
- "versionCode": 58,
- "versionName": "2.43",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.43/VoiceRouterTTS-2.43-8f986210.apk",
- "sha256": "dc4ded639785ea8c453b1691e3fcdbafc546d7260c141f07594491e4f29440a4",
- "sizeBytes": 192000,
+ "versionCode": 59,
+ "versionName": "2.44",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.44/VoiceRouterTTS-2.44-5adb6daf.apk",
+ "sha256": "113aebc10d89d0a09beca8b676f62063b138a34e9623d24f7be1b724075804e3",
+ "sizeBytes": 191776,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.43. A message containing a number with eleven or twelve digits no longer goes silent: the code that turns numbers into words ran off the end of its list and stopped the whole message before anything was spoken, and that is fixed. If any other text fault ever happens, the message is now spoken as it arrived instead of going quiet. The App tab no longer says a language with no engine chosen will stay silent, because the Google TTS backup does speak it. On a fresh install the one sentence that says what to do first is asked for in English, so it is not lost. The number style choices now say the words apply to Hindi and English text, and other languages are left to the speech engine. The analysis screen and the self-check can no longer crash on a number the word code cannot read. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.43। ग्यारह या बारह अंकों की संख्या वाला संदेश अब चुप नहीं रहता: संख्या को शब्दों में बदलने वाला कोड अपनी सूची से बाहर निकल जाता था और कुछ भी बोलने से पहले पूरा संदेश रोक देता था, वह ठीक हो गया है। अगर आगे कभी पाठ में कोई और त्रुटि हो, तो संदेश चुप होने के बजाय वैसा ही बोला जाएगा जैसा वह आया था। ऐप टैब अब यह नहीं कहता कि जिस भाषा के लिए कोई इंजन नहीं चुना गया वह चुप रहेगी, क्योंकि गूगल TTS बैकअप उसे बोलता है। नई स्थापना पर पहले क्या करना है, यह बताने वाला एक वाक्य अब अंग्रेज़ी में माँगा जाता है, इसलिए वह खोता नहीं। संख्या शैली के विकल्प अब बताते हैं कि शब्द हिंदी और अंग्रेज़ी पाठ पर लागू होते हैं, और बाकी भाषाएँ वाक् इंजन पर छोड़ दी जाती हैं। विश्लेषण स्क्रीन और स्व-जाँच अब ऐसी संख्या पर बंद नहीं हो सकते जिसे शब्द कोड पढ़ न सके। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.44. The version and a Check for updates button now sit in a bar at the top of the screen, above the tabs and outside them, so one swipe from the top of any tab reaches them. The button in Advanced that only pointed to the App tab is gone, and the App tab keeps the update settings. The Join our WhatsApp group button is removed from About. Log sharing still opens WhatsApp when you choose to share a log, because that is how logs reach us; tell us if you want that gone too. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.44। अब संस्करण और जाँच का बटन स्क्रीन के सबसे ऊपर एक पट्टी में हैं, टैब के ऊपर और टैब से बाहर, इसलिए किसी भी टैब से एक स्वाइप में वे मिल जाते हैं। एडवांस्ड टैब में जो बटन सिर्फ़ ऐप टैब की ओर इशारा करता था, वह हटा दिया गया है, और ऐप टैब में अपडेट की सेटिंग्स पहले की तरह हैं। हमारे व्हाट्सएप ग्रुप से जुड़ने का बटन अब बारे में टैब में नहीं है। लॉग भेजते समय व्हाट्सएप अब भी खुलता है, क्योंकि लॉग हम तक इसी तरह पहुँचते हैं; अगर वह भी हटाना हो तो बताइए। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

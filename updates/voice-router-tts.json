@@ -1,12 +1,12 @@
 {
- "versionCode": 56,
- "versionName": "2.41",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.41/VoiceRouterTTS-2.41-9b585d81.apk",
- "sha256": "86b3af7b70d2765ee4139b4ed1613e62bb5a39359d69e97e694daa6623648bf8",
- "sizeBytes": 191128,
+ "versionCode": 58,
+ "versionName": "2.43",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.43/VoiceRouterTTS-2.43-8f986210.apk",
+ "sha256": "dc4ded639785ea8c453b1691e3fcdbafc546d7260c141f07594491e4f29440a4",
+ "sizeBytes": 192000,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.41. A language with no engine chosen, or an engine that fails, now falls back to Google TTS for that piece instead of leaving silence. In Hindi text, numbers are spoken in Hindi words, such as एक लाख and बारह हज़ार, with the scale you chose. Phone numbers are now read digit by digit rather than turned into words. Flags are spoken as the country they are. The speed and pitch for a language now sit under that language in the Voices tab and are saved for it alone. The log still names the language and the engine for every piece. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.41। अब अगर किसी भाषा के लिए कोई इंजन नहीं चुना गया, या चुना गया इंजन नाकाम हुआ, तो उस हिस्से को गूगल TTS बोलता है, चुप्पी नहीं रहती। हिंदी पाठ में संख्याएँ हिंदी शब्दों में बोली जाती हैं, जैसे एक लाख और बारह हज़ार, और पैमाना वही रहता है जो आपने चुना है। फ़ोन नंबर अब अंकों में पढ़े जाते हैं, शब्दों में नहीं। झंडे देश के नाम से बोले जाते हैं। जिस भाषा को सेट कर रहे हैं, उसकी गति और पिच अब उसी भाषा के नीचे मिलती हैं और उसी के लिए सहेजी जाती हैं। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.43. A message containing a number with eleven or twelve digits no longer goes silent: the code that turns numbers into words ran off the end of its list and stopped the whole message before anything was spoken, and that is fixed. If any other text fault ever happens, the message is now spoken as it arrived instead of going quiet. The App tab no longer says a language with no engine chosen will stay silent, because the Google TTS backup does speak it. On a fresh install the one sentence that says what to do first is asked for in English, so it is not lost. The number style choices now say the words apply to Hindi and English text, and other languages are left to the speech engine. The analysis screen and the self-check can no longer crash on a number the word code cannot read. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.43। ग्यारह या बारह अंकों की संख्या वाला संदेश अब चुप नहीं रहता: संख्या को शब्दों में बदलने वाला कोड अपनी सूची से बाहर निकल जाता था और कुछ भी बोलने से पहले पूरा संदेश रोक देता था, वह ठीक हो गया है। अगर आगे कभी पाठ में कोई और त्रुटि हो, तो संदेश चुप होने के बजाय वैसा ही बोला जाएगा जैसा वह आया था। ऐप टैब अब यह नहीं कहता कि जिस भाषा के लिए कोई इंजन नहीं चुना गया वह चुप रहेगी, क्योंकि गूगल TTS बैकअप उसे बोलता है। नई स्थापना पर पहले क्या करना है, यह बताने वाला एक वाक्य अब अंग्रेज़ी में माँगा जाता है, इसलिए वह खोता नहीं। संख्या शैली के विकल्प अब बताते हैं कि शब्द हिंदी और अंग्रेज़ी पाठ पर लागू होते हैं, और बाकी भाषाएँ वाक् इंजन पर छोड़ दी जाती हैं। विश्लेषण स्क्रीन और स्व-जाँच अब ऐसी संख्या पर बंद नहीं हो सकते जिसे शब्द कोड पढ़ न सके। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

@@ -1,12 +1,12 @@
 {
- "versionCode": 61,
- "versionName": "2.46",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.46/VoiceRouterTTS-2.46-eaf0fb12.apk",
- "sha256": "fb67d822feb3c9bc5992c422653b0ff2c1893ace6f902bea51ce5b0946eb835a",
- "sizeBytes": 193468,
+ "versionCode": 62,
+ "versionName": "2.47",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.47/VoiceRouterTTS-2.47-db6a5a9b.apk",
+ "sha256": "7707802b6464ce925eaa5be749bb5bf0fe302456532f60174195a3adf135d940",
+ "sizeBytes": 196728,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.46. A new Mode tab, between Voices and Text, with three choices. Follow the text is the default and is exactly what the app did before, so nothing changes unless you change it. One language always reads everything in the language you choose, and Android's own language hint no longer overrides that choice. Google TTS only sends everything to Google TTS, and says so plainly if Google TTS is not installed. The tab also has a place to type or paste a line, hear it, and see part by part which language and which engine spoke, so you can check a mode yourself. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.46। वॉइस और टेक्स्ट के बीच एक नया मोड टैब है, जिसमें तीन विकल्प हैं। पाठ के अनुसार पहले से चल रहा तरीका है और वही डिफ़ॉल्ट है, इसलिए जब तक आप खुद न बदलें कुछ नहीं बदलता। एक भाषा हमेशा में सब कुछ उसी भाषा में पढ़ा जाता है जो आप चुनते हैं, और अब एंड्रॉइड का भाषा संकेत उस चुनाव को नहीं बदलता। सिर्फ़ गूगल TTS में सब कुछ गूगल TTS को जाता है, और अगर गूगल TTS नहीं है तो टैब साफ़ बताता है। टैब में एक जगह भी है जहाँ आप एक पंक्ति लिख या चिपका सकते हैं, उसे सुन सकते हैं, और हिस्से के हिसाब से देख सकते हैं कि कौन सी भाषा और कौन सा इंजन बोला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.47. The Voices screen now runs in the order language, engine, voice variant, speed, volume, pitch, test, and every language keeps its own volume; at full volume nothing is added to what is sent to the engine. In one language always, an emoji is now named in that language, so it no longer splits the sentence or brings a second voice into it. The log now opens with how many speech requests arrived and how many lines were written, and when those two differ it says so in plain words and gives the reason, because a log that fails silently is worse than no log. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.47। वॉइस स्क्रीन अब इस क्रम में है: भाषा, इंजन, आवाज़ का रूप, गति, आवाज़ की तेज़ी, पिच, जाँच, और हर भाषा अपनी आवाज़ की तेज़ी याद रखती है; पूरी आवाज़ पर इंजन को भेजे जाने वाले संदेश में कुछ नहीं जोड़ा जाता। एक भाषा हमेशा में इमोजी अब उसी भाषा में बोला जाता है, इसलिए वह वाक्य को नहीं तोड़ता और दूसरी आवाज़ नहीं लाता। लॉग अब सबसे पहले बताता है कि कितने बोलने के अनुरोध आए और कितनी पंक्तियाँ लिखी गईं, और जब ये दोनों अलग हों तो साफ़ शब्दों में कारण भी बताता है, क्योंकि चुपचाप विफल होने वाला लॉग न होने से बुरा है। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

@@ -1,12 +1,12 @@
 {
- "versionCode": 62,
- "versionName": "2.47",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.47/VoiceRouterTTS-2.47-db6a5a9b.apk",
- "sha256": "7707802b6464ce925eaa5be749bb5bf0fe302456532f60174195a3adf135d940",
- "sizeBytes": 196728,
+ "versionCode": 63,
+ "versionName": "2.48",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.48/VoiceRouterTTS-2.48-cc7c30d5.apk",
+ "sha256": "7e533dec92b85613744ceb91b90c34ea7f78dd3eee08f631e86ceba61dcb7450",
+ "sizeBytes": 198180,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.47. The Voices screen now runs in the order language, engine, voice variant, speed, volume, pitch, test, and every language keeps its own volume; at full volume nothing is added to what is sent to the engine. In one language always, an emoji is now named in that language, so it no longer splits the sentence or brings a second voice into it. The log now opens with how many speech requests arrived and how many lines were written, and when those two differ it says so in plain words and gives the reason, because a log that fails silently is worse than no log. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.47। वॉइस स्क्रीन अब इस क्रम में है: भाषा, इंजन, आवाज़ का रूप, गति, आवाज़ की तेज़ी, पिच, जाँच, और हर भाषा अपनी आवाज़ की तेज़ी याद रखती है; पूरी आवाज़ पर इंजन को भेजे जाने वाले संदेश में कुछ नहीं जोड़ा जाता। एक भाषा हमेशा में इमोजी अब उसी भाषा में बोला जाता है, इसलिए वह वाक्य को नहीं तोड़ता और दूसरी आवाज़ नहीं लाता। लॉग अब सबसे पहले बताता है कि कितने बोलने के अनुरोध आए और कितनी पंक्तियाँ लिखी गईं, और जब ये दोनों अलग हों तो साफ़ शब्दों में कारण भी बताता है, क्योंकि चुपचाप विफल होने वाला लॉग न होने से बुरा है। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.48. The Log tab now opens by telling you which speech engine Android is set to use, in the name Android shows you, and when this app was last asked to speak; when it is not this app it says so on the first line. Under that are the request counters, in the same words as in the shared log, because both are built from one place. Measure now no longer closes the app: the whole measurement is protected, and if it fails the page says what went wrong and the reason is written in the log. Every button on the Log tab and the Mode tab is protected the same way. The app also writes a line when its speech service starts, so a service that is running but never asked to speak is visible. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.48। लॉग टैब अब सबसे पहले बताता है कि एंड्रॉयड किस स्पीच इंजन से बोलने को कहा गया है, उसी नाम से जो एंड्रॉयड दिखाता है, और इस ऐप से आखिरी बार कब बोलने को कहा गया; जब यह ऐप नहीं हो, तो पहली पंक्ति में यही लिखा होता है। उसके नीचे अनुरोधों की गिनती है, साझा लॉग जैसे शब्दों में। मेज़र नाउ अब ऐप को बंद नहीं करता; अगर नाप विफल हो, तो पेज बताता है क्या गलत हुआ और कारण लॉग में लिखा जाता है। लॉग और मोड टैब का हर बटन इसी तरह सुरक्षित है। स्पीच सेवा शुरू होने पर भी एक पंक्ति लिखी जाती है। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

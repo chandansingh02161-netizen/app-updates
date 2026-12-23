@@ -1,12 +1,12 @@
 {
- "versionCode": 60,
- "versionName": "2.45",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.45/VoiceRouterTTS-2.45-d6c60dc1.apk",
- "sha256": "181dd91f55e1a91ffbffc73875c914cea040a505b25a63623ef810c829c0d37b",
- "sizeBytes": 191928,
+ "versionCode": 61,
+ "versionName": "2.46",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.46/VoiceRouterTTS-2.46-eaf0fb12.apk",
+ "sha256": "fb67d822feb3c9bc5992c422653b0ff2c1893ace6f902bea51ce5b0946eb835a",
+ "sizeBytes": 193468,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.45. The version and the Check for updates button are now the first thing on every tab, just above that tab's heading, so one backward swipe from a heading reaches them and one forward swipe from the start of a tab. The check button now says what a press will do: check, cancel a download, or install a ready update. The About text now says logs go to WhatsApp only when you press Share log on the Log tab. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.45। संस्करण और जाँच का बटन अब हर टैब पर सबसे पहले हैं, उस टैब के शीर्षक से ठीक ऊपर, इसलिए शीर्षक से एक पीछे का स्वाइप उन तक पहुँचता है और टैब के आरंभ से एक आगे का स्वाइप। जाँच का बटन अब बताता है कि दबाने पर क्या होगा: जाँच, डाउनलोड रद्द, या तैयार अपडेट इंस्टॉल। बारे में टैब का पाठ अब कहता है कि लॉग व्हाट्सएप पर सिर्फ़ तब जाते हैं जब आप लॉग टैब पर लॉग भेजें दबाते हैं। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.46. A new Mode tab, between Voices and Text, with three choices. Follow the text is the default and is exactly what the app did before, so nothing changes unless you change it. One language always reads everything in the language you choose, and Android's own language hint no longer overrides that choice. Google TTS only sends everything to Google TTS, and says so plainly if Google TTS is not installed. The tab also has a place to type or paste a line, hear it, and see part by part which language and which engine spoke, so you can check a mode yourself. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.46। वॉइस और टेक्स्ट के बीच एक नया मोड टैब है, जिसमें तीन विकल्प हैं। पाठ के अनुसार पहले से चल रहा तरीका है और वही डिफ़ॉल्ट है, इसलिए जब तक आप खुद न बदलें कुछ नहीं बदलता। एक भाषा हमेशा में सब कुछ उसी भाषा में पढ़ा जाता है जो आप चुनते हैं, और अब एंड्रॉइड का भाषा संकेत उस चुनाव को नहीं बदलता। सिर्फ़ गूगल TTS में सब कुछ गूगल TTS को जाता है, और अगर गूगल TTS नहीं है तो टैब साफ़ बताता है। टैब में एक जगह भी है जहाँ आप एक पंक्ति लिख या चिपका सकते हैं, उसे सुन सकते हैं, और हिस्से के हिसाब से देख सकते हैं कि कौन सी भाषा और कौन सा इंजन बोला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

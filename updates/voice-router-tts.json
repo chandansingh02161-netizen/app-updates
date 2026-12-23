@@ -1,12 +1,12 @@
 {
- "versionCode": 66,
- "versionName": "2.51",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.51/VoiceRouterTTS-2.51-0f9f3614.apk",
- "sha256": "4f70347c27250bd1d03ad7e73688d00424a61e21d9602f85bb99ae0ab451fff9",
- "sizeBytes": 199384,
+ "versionCode": 67,
+ "versionName": "2.52",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.52/VoiceRouterTTS-2.52-d9a26454.apk",
+ "sha256": "32c5c14951eea68dc081d7fef19cd904ad2923d9f6be41e65b5c4f71bcba53b3",
+ "sizeBytes": 199428,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.51. When the engine you chose for a language fails and Google TTS cannot speak it either, the Voices tab now records that reason only for that language and only when you actually chose an engine for it, so it can never show a reason left over from another language and can never blame you for a choice you did not make. Nothing else in the app changed. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.51। जब किसी भाषा के लिए चुना गया इंजन विफल हो और Google TTS भी उसे न बोल पाए, तो वॉइस टैब वह कारण केवल उसी भाषा के लिए रखता है और केवल तब जब आपने उस भाषा के लिए इंजन चुना हो, इसलिए वह कभी किसी दूसरी भाषा का पुराना कारण नहीं दिखाता और कभी आप पर ऐसी पसंद का दोष नहीं डालता जो आपने नहीं की। ऐप में और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.52. When the engine you chose for a language fails and Google TTS cannot speak it either, the Voices tab now shows the reason from the engine you chose, not the reason from the backup attempt, so the sentence no longer sends you looking in the wrong settings. Nothing else in the app changed. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.52। जब किसी भाषा के लिए चुना गया इंजन विफल हो और Google TTS भी उसे न बोल पाए, तो वॉइस टैब अब उसी इंजन का कारण दिखाता है जो आपने चुना था, बैकअप प्रयास का कारण नहीं, इसलिए वाक्य अब आपको गलत सेटिंग में नहीं भेजता। ऐप में और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

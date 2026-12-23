@@ -1,12 +1,12 @@
 {
- "versionCode": 69,
- "versionName": "2.54",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.54/VoiceRouterTTS-2.54-dc47989e.apk",
- "sha256": "3785a1a2022536d8d53b46f87348150d6016b1b5d5c70f43d590613cba09b546",
- "sizeBytes": 199556,
+ "versionCode": 70,
+ "versionName": "2.55",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.55/VoiceRouterTTS-2.55-c8ce0c34.apk",
+ "sha256": "c2ad000ee6667c22e9c3314fefa843f7a1bcf38d805c9fdafcb08d2610df094e",
+ "sizeBytes": 201084,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.54. If you chose an engine for a language and it could not be started, the Voices tab now says so, with the reason, instead of staying quiet because no usable engine was found at that moment. Nothing else in the app changed. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.54। अगर आपने किसी भाषा के लिए इंजन चुना है और वह शुरू नहीं हो सका, तो वॉइस टैब अब यह बताता है, कारण के साथ, चुप रहने के बजाय। ऐप में और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.55. The log now answers more of the questions we could not answer from your last logs. Each speech line carries the output route it was sent to, and, when this app plays the sound itself, how long it took before the sound was really moving, not just when it was handed over. The time before speech is now split into settings, text rules, language detection and the rest, so a slow start can be pointed at the part that caused it. If a request is counted and never written down, the app now names it, gives the time it arrived and the reason, instead of saying that no reason was recorded. Nothing else in the app changed. Not tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.55। लॉग अब उन सवालों के और जवाब देता है जो आपके पिछले लॉग से नहीं मिल पाते थे। हर बोलने वाली पंक्ति अब बताती है कि आवाज़ किस आउटपुट रास्ते पर गई, और जब यह ऐप खुद आवाज़ बजाता है तो यह भी कि आवाज़ असल में चलना कब शुरू हुई। बोलने से पहले का समय अब सेटिंग, टेक्स्ट नियम, भाषा पहचान और बाकी में बँटा है। अगर कोई अनुरोध गिना गया और लिखा नहीं गया, तो ऐप अब उसका नाम, उसका समय और कारण बताता है। ऐप में और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
  "publishedAt": "2026-12-23"
 }

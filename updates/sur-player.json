@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0.1",
-  "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sur-player-v2.0.1/SurPlayer-2.0.1.apk",
-  "sha256": "6f5c43630d51cfc1d7162db3dd3fdbc69dcff455a12b90eb4c3561c1e94f560b",
-  "sizeBytes": 3847583,
-  "minVersionCode": 1,
-  "certSha256": "413a8d8209bfa14baacb2f0ae6705d3da5fa19fa4834f9e0999880d91aee32b9",
-  "changelogEn": "What's new in Sur Player 2.0.1:\n• Scale buttons now behave exactly like the old 1.7 version: no extra spoken message on every press.\n• The pitch line, scale line and diagnostics line can now be reached by swiping, so TalkBack can read them any time.\n• Small fixes in the diagnostics line and the diagnostic log.",
-  "changelogHi": "सुर प्लेयर 2.0.1 में नया:\n• सुर बदलने के बटन अब बिल्कुल पुराने 1.7 संस्करण जैसे काम करते हैं: हर दबाव पर अलग से बोला गया संदेश बंद।\n• सुर वाली पंक्ति, स्केल वाली पंक्ति और डायग्नोस्टिक पंक्ति अब स्वाइप करके पढ़ी जा सकती हैं, TalkBack से कभी भी।\n• डायग्नोस्टिक पंक्ति और डायग्नोस्टिक लॉग में छोटे सुधार।",
-  "publishedAt": "2026-12-08"
+ "versionCode": 3,
+ "versionName": "2.0.2",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/sur-player-v2.0.2/SurPlayer-2.0.2.apk",
+ "sha256": "ef7d55a326c3d83b91808331b9264be700bdce09a587df32219ea501ab8707fe",
+ "sizeBytes": 3851679,
+ "minVersionCode": 1,
+ "certSha256": "413a8d8209bfa14baacb2f0ae6705d3da5fa19fa4834f9e0999880d91aee32b9",
+ "changelogEn": "What's new in Sur Player 2.0.2:\n• The update download now shows the real percentage and the megabytes as the file arrives.\n• When the phone has not been told the file size yet, the row says how many megabytes have arrived instead of showing a wrong 0 percent.\n• Progress is spoken every 10 percent, or every half megabyte while the size is unknown, and the line keeps changing until the download ends; TalkBack reads the same words when you focus the line.",
+ "changelogHi": "सुर प्लेयर 2.0.2 में नया:\n• अपडेट डाउनलोड अब असली प्रतिशत और मेगाबाइट दिखाता है जैसे-जैसे फ़ाइल आती है।\n• जब फ़ोन को फ़ाइल का आकार अभी पता न हो, तो पंक्ति बताती है कि कितनी मेगाबाइट आ चुकी हैं, ग़लत 0 प्रतिशत नहीं दिखाती।\n• प्रगति हर 10 प्रतिशत पर बोली जाती है, और जब आकार पता न हो तो हर आधे मेगाबाइट पर, और पंक्ति डाउनलोड खत्म होने तक बदलती रहती है; उस पंक्ति पर रुकने पर TalkBack वही शब्द पढ़ता है।",
+ "publishedAt": "2026-12-24"
 }

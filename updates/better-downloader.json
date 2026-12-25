@@ -1,12 +1,12 @@
 {
- "versionCode": 32,
- "versionName": "1.27",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.27/Stow-1.27-arm64.apk",
- "sha256": "4b553f90427ffca68c686ce07d7d93ad0965254f958d293d94b293f64fd5fe70",
- "sizeBytes": 33645371,
+ "versionCode": 33,
+ "versionName": "1.28",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.28/Stow-1.28-arm64.apk",
+ "sha256": "3a638d84dcea59969665375bfbad66845698fc4f48baa5ce2a35b53e3d8e2071",
+ "sizeBytes": 33650379,
  "minVersionCode": 1,
  "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
- "changelogEn": "Download progress now speaks every 10 percent instead of every 25, so a slow download keeps reporting movement. When the server does not say how big the file is, the app speaks every half megabyte downloaded and says the total size is not known yet, and never speaks a percentage. The first thing said when a download starts is that it is starting, never zero percent. The engine update says it is starting before it says it is working.",
- "changelogHi": "डाउनलोड प्रगति अब हर 25 की जगह हर 10 प्रतिशत पर बोलती है। जब सर्वर फ़ाइल का आकार नहीं बताता, तो ऐप हर आधा मेगाबाइट पर बोलता है और कहता है कि कुल आकार अभी पता नहीं, प्रतिशत नहीं बोलता। डाउनलोड शुरू होने पर सबसे पहले यही बोला जाता है कि शुरू हो रहा है, शून्य प्रतिशत नहीं। डाउनलोड इंजन अपडेट काम शुरू करने से पहले बताता है कि शुरू हो रहा है।",
- "publishedAt": "2026-12-24T10:58:26Z"
+ "changelogEn": "Fixed a crash: after a download engine update the app kept a background task running until Android closed the app; every path now stops it. Update progress speaks a few short lines instead of a stream, at most one every 3 seconds and only after the number moved 10 points. A new Read progress button reads the exact percentage and megabytes on demand. Unknown size says how much has arrived and never a percentage. Speech now uses the mechanism Google recommends instead of the announcement call Android 16 deprecated.",
+ "changelogHi": "क्रैश ठीक हुई: डाउनलोड इंजन अपडेट के बाद ऐप पृष्ठभूमि कार्य चलाता रहता था; अब हर रास्ते पर वह रुकता है। अपडेट प्रगति अब थोड़ी छोटी पंक्तियाँ बोलती है, हर 3 सेकंड में अधिकतम एक और तभी जब संख्या 10 प्रतिशत बढ़े। नया प्रगति सुनें बटन सटीक प्रतिशत और मेगाबाइट बोलता है। आकार पता न हो तो कितना आ गया यह बताता है, प्रतिशत नहीं। आवाज़ अब Google के सुझाए तरीके से आती है, Android 16 में हटाई गई पुरानी विधि से नहीं।",
+ "publishedAt": "2026-12-25T11:59:33Z"
 }

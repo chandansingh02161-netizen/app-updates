@@ -1,12 +1,12 @@
 {
- "versionCode": 72,
- "versionName": "2.57",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.57/VoiceRouterTTS-2.57-33e5513c.apk",
- "sha256": "358c16af12af8a0d168774b5fc973d2d2a379d72a7e34202c91de74a08f939ac",
- "sizeBytes": 202456,
+ "versionCode": 73,
+ "versionName": "2.58",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.58/VoiceRouterTTS-2.58-6d35292a.apk",
+ "sha256": "1fd7e1ecf741b0798b33e2260cdf20b5b9e95879ce79d084203834476af422b7",
+ "sizeBytes": 203680,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.57. The download progress now says what is really happening. It shows the real percentage and the megabytes, and when the size of the file is not known yet it says that in words instead of showing a number that is not true. The progress line can no longer freeze: it keeps asking while a download is running, and a download started from the update dialog now shows progress too. Progress is spoken every 10 percent, or every half megabyte while the size is unknown. Nothing else changed. Not tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.57। डाउनलोड की प्रगति अब वही बताती है जो सच में हो रहा है। असली प्रतिशत और मेगाबाइट दिखते हैं, और जब फ़ाइल का आकार अभी पता न हो तो यह शब्दों में लिखा होता है, कोई ऐसा नंबर नहीं जो सच न हो। प्रगति की लाइन अब अटक नहीं सकती: डाउनलोड चलने तक यह पूछती रहती है, और अपडेट डायलॉग से शुरू हुआ डाउनलोड भी प्रगति दिखाता है। प्रगति हर 10 प्रतिशत पर बोली जाती है, और जब आकार पता न हो तो हर आधे मेगाबाइट पर। और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
- "publishedAt": "2026-12-24"
+ "changelogEn": "Voice Router TTS 2.58. The bypass switch has moved: it is now the first thing in the About section of the App tab, it says its own state (Bypass speech: on, or Bypass speech: off), and one double tap switches it. The Advanced tab no longer holds a second copy; it points to the switch instead.\n\nBypass speech also checks its own work now. After asking Android to send accessibility speech to the phone speaker, it reads back the route, the communication device and where its own silent stream is routed, and when those do not agree it plays that sentence itself instead of leaving it on Bluetooth. It checks again 400 ms into the sentence, and the next sentence is played by the app if the sound left the phone speaker.\n\nEvery bypass attempt is written in the log, including one skipped because the switch is off, so the log can no longer be silent about it. The app also no longer uses the announcement call that Android 16 deprecated: short messages go into a polite live region above the heading.\n\nNot tested on the phone: this build. What only the phone can show: whether your Android honours the phone speaker request.",
+ "changelogHi": "वॉइस राउटर TTS 2.58। बायपास स्पीच का स्विच अब App टैब के About हिस्से में सबसे ऊपर है, और उसका हाल उसी के नाम में लिखा रहता है। बायपास अब यह भी जांचता है कि आवाज़ सच में फ़ोन स्पीकर पर पहुँची या नहीं; जब वह पक्का न हो, ऐप वह वाक्य खुद बजाता है। स्विच बंद हो तो भी लॉग में लिखा जाता है कि बायपास छोड़ा गया और क्यों। ऐप अब वह announcement कॉल नहीं करता जिसे Android 16 ने पुराना बता दिया है; छोटे संदेश एक polite live region में जाते हैं। और कुछ नहीं बदला। फ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "publishedAt": "2026-12-25"
 }

@@ -1,12 +1,12 @@
 {
- "versionCode": 33,
- "versionName": "1.28",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.28/Stow-1.28-arm64.apk",
- "sha256": "3a638d84dcea59969665375bfbad66845698fc4f48baa5ce2a35b53e3d8e2071",
- "sizeBytes": 33650379,
+ "versionCode": 34,
+ "versionName": "1.29",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/better-downloader-v1.29/Stow-1.29-arm64.apk",
+ "sha256": "9706477a9bc9e6d8912aaf1651ffd33b39d2f37fb88916bed7bdf7af4bb06fbe",
+ "sizeBytes": 33654759,
  "minVersionCode": 1,
  "certSha256": "3dbf43a08b67bc0b966695ac776e4652b067299fe45f6ce78b42a0ce80fccb8a",
- "changelogEn": "Fixed a crash: after a download engine update the app kept a background task running until Android closed the app; every path now stops it. Update progress speaks a few short lines instead of a stream, at most one every 3 seconds and only after the number moved 10 points. A new Read progress button reads the exact percentage and megabytes on demand. Unknown size says how much has arrived and never a percentage. Speech now uses the mechanism Google recommends instead of the announcement call Android 16 deprecated.",
- "changelogHi": "क्रैश ठीक हुई: डाउनलोड इंजन अपडेट के बाद ऐप पृष्ठभूमि कार्य चलाता रहता था; अब हर रास्ते पर वह रुकता है। अपडेट प्रगति अब थोड़ी छोटी पंक्तियाँ बोलती है, हर 3 सेकंड में अधिकतम एक और तभी जब संख्या 10 प्रतिशत बढ़े। नया प्रगति सुनें बटन सटीक प्रतिशत और मेगाबाइट बोलता है। आकार पता न हो तो कितना आ गया यह बताता है, प्रतिशत नहीं। आवाज़ अब Google के सुझाए तरीके से आती है, Android 16 में हटाई गई पुरानी विधि से नहीं।",
- "publishedAt": "2026-12-25T11:59:33Z"
+ "changelogEn": "Update progress now speaks on every screen, not only the Update screen: starting it from the main screen talks, and leaving that screen during a download keeps talking. A long download no longer goes quiet after about two minutes: the old limit of eight lines is gone and the new limit is twelve lines a minute, which a normal download never reaches. If the download finishes or fails while you are in another app, the app says so in a short spoken message instead of only posting a notification. One voice only: the Update screen uses its own line and no screen says a line twice. Nothing else about the lines changed: 10 points and 3 seconds between them, a reminder every 15 seconds, and the Read progress button. Not tested on a phone: no TalkBack pass was run, and whether Android speaks the short message shown while the app is in the background can only be seen on the phone.",
+ "changelogHi": "अपडेट प्रगति अब हर स्क्रीन पर बोलती है, सिर्फ़ अपडेट स्क्रीन पर नहीं: मुख्य स्क्रीन से शुरू करने पर भी सुनाई देती है, और स्क्रीन छोड़ने पर भी। लंबा डाउनलोड अब लगभग दो मिनट बाद चुप नहीं होता: आठ पंक्तियों की पुरानी सीमा हट गई है, अब एक मिनट में बारह पंक्तियों की सीमा है जिस तक सामान्य डाउनलोड पहुँचता ही नहीं। डाउनलोड पूरा होने या विफल होने पर, अगर आप किसी दूसरे ऐप में हैं, तो ऐप सिर्फ़ सूचना देने के बजाय छोटी आवाज़ में बताता है। एक ही आवाज़: अपडेट स्क्रीन अपनी ही पंक्ति बोलती है और कोई स्क्रीन कोई पंक्ति दो बार नहीं दोहराती। पंक्तियों की आवाज़ में और कुछ नहीं बदला: 10 प्रतिशत और 3 सेकंड का अंतर, हर 15 सेकंड में याद दिलाना, और प्रगति सुनें बटन। फ़ोन पर जाँचा नहीं गया: TalkBack जाँच नहीं हुई।",
+ "publishedAt": "2026-12-26T04:44:26Z"
 }

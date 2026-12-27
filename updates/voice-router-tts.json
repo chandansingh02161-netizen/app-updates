@@ -1,12 +1,12 @@
 {
- "versionCode": 81,
- "versionName": "2.66",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.66/VoiceRouterTTS-2.66-9c0d1a0f.apk",
- "sha256": "890b8a38a4499736e85af6cd025fa89d2e7981807db5531e972350acd00f4cf9",
- "sizeBytes": 329951,
+ "versionCode": 83,
+ "versionName": "2.68",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.68/VoiceRouterTTS-2.68-21172ecc.apk",
+ "sha256": "71f16e9c11e73064de4d334c9f6f165eb4a768fe16311f008ae20022abfa3b30",
+ "sizeBytes": 330243,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.66.\n\nThis build adds a small language model that helps decide which language a line is in. It only speaks up when the app's own detection is unsure, the line is not in Latin script, and a voice is installed for the language it suggests. In every other case, and whenever the model cannot load, the app answers exactly as 2.65 does.\n\nMost people will hear no change yet. The languages it can add are the ones this phone has no voice for, so it is groundwork for the voices that come later rather than a fix you can hear today.\n\nTwo things you will notice. The download is about 124 KB bigger than 2.65. And there is a new heading at the end of the About section, called Licences, which names the four text collections the model was trained on and has a button to read the full licence text inside the app.\n\nNot tested on the phone: this build.",
+ "changelogEn": "Voice Router TTS 2.68.\n\nThis fixes the silence. On 2.66 Hindi went quiet on the phone and stayed quiet for the rest of that run. The cause was one empty answer. The app asked the engine which voices it had for Hindi, got nothing back, believed it, and never asked again: from then on it had nothing to speak Hindi with. The app recorded the same rejection 20 times, and 32 requests produced no sound at all, across 46 minutes. The same phone spoke Hindi again once the service restarted.\n\nNow it asks again. An empty or failed answer is re-read up to three times, 120 milliseconds apart, and it is never kept. The next request asks again, so no answer can switch a language off for the life of the app. A failure inside the engine's voice list no longer empties that list, and no longer marks that engine as ready when it is not. The re-reads are spaced: they run at most once every two seconds, so a long Hindi message does not pay them on every piece and a silence does not turn into a stutter.\n\nYou will hear a different voice in one case, and I want you to know it before you hear it. If the engine you chose still has no voice for a line's language, the app asks the other engines you have chosen first, then any other engine installed on the phone, to speak that line. The log names the engine that actually spoke, so the record never says your chosen engine spoke when another one did. If no engine on the phone can speak the language, the app says so once, out loud, in English, and the log lists each line it could not speak.\n\nThree smaller changes were ready before this build and travel with it. The language model now checks that a voice is actually installed for the language it suggests before it changes an answer, so it declines more often and the app stays as it was. Its log line now names which condition stopped a change, instead of one vague sentence. And a test runner that belonged only in development has been removed from the app.\n\nNot tested on the phone: this build.",
  "changelogHi": "",
  "publishedAt": "2026-12-27"
 }

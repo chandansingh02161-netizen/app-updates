@@ -1,12 +1,12 @@
 {
- "versionCode": 79,
- "versionName": "2.64",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.64/VoiceRouterTTS-2.64-96a1ea5a.apk",
- "sha256": "e8e2611bd52a842d7fb982a2df9fe3e3bf65696b6f7e3fac1a640c94e8ca92e6",
- "sizeBytes": 206664,
+ "versionCode": 80,
+ "versionName": "2.65",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.65/VoiceRouterTTS-2.65-2dcf7c1c.apk",
+ "sha256": "2f673ee75eefa1e46239887feca4f871fbd3bd0573e41560b9097d1bb305aff6",
+ "sizeBytes": 206744,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.64.\n\nA short message in Hindi, written in English letters, could be read out in a foreign language and in a voice you never chose. On 27 December one notification line was taken for Italian and read in an Italian voice. That is fixed: when a line shows words of a language you have an engine for, it stays in your language, and a genuinely foreign message is still read in its own language.\n\nThe speech log now names, for every sentence, the language, the engine and the voice that spoke it, so a wrong voice can be proved from one log instead of guessed at.\n\nNot tested on the phone: this build.",
- "changelogHi": "वॉइस राउटर TTS 2.64।\n\nहिंदी में लिखा एक छोटा संदेश, अंग्रेज़ी अक्षरों में, किसी दूसरी भाषा और ऐसी आवाज़ में पढ़ा जा सकता था जो आपने चुनी नहीं थी। 27 दिसंबर को एक notification की पंक्ति इतालवी मान ली गई और इतालवी आवाज़ में पढ़ी गई। यह ठीक हो गया: जब किसी पंक्ति में उस भाषा के शब्द हों जिसका engine आपके पास है, तो वह आपकी भाषा में ही रहती है, और सचमुच विदेशी संदेश अपनी ही भाषा में पढ़ा जाता है।\n\nअब speech log हर वाक्य के लिए भाषा, engine और आवाज़ का नाम लिखता है, ताकि गलत आवाज़ एक ही log से साबित हो सके, अंदाज़े से नहीं।\n\nफ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "changelogEn": "Voice Router TTS 2.65.\n\nEveryday Marathi, written in Devanagari, was being read in the Hindi voice because short Marathi lines carry no word the app's Marathi list already knew. The list now has the common ones: होय, बरं, झालं, पडला, वाचले, केलं, दिलं, घेतलं, आलं, गेलं, बघितलं, निघालो and वाचलं. Only that list changed; nothing in how the app decides was touched.\n\nOne phrase changes side and is worth saying: अच्छा बरं is now read as Marathi, which is what it is.\n\nNot tested on the phone: this build.",
+ "changelogHi": "",
  "publishedAt": "2026-12-27"
 }

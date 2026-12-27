@@ -1,12 +1,12 @@
 {
- "versionCode": 78,
- "versionName": "2.63",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.63/VoiceRouterTTS-2.63-f25d5151.apk",
- "sha256": "17d2c58847a58d4a48b8fe3e1b94b0c7ecfbf1adef9047868205582a825395be",
- "sizeBytes": 205648,
+ "versionCode": 79,
+ "versionName": "2.64",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.64/VoiceRouterTTS-2.64-96a1ea5a.apk",
+ "sha256": "e8e2611bd52a842d7fb982a2df9fe3e3bf65696b6f7e3fac1a640c94e8ca92e6",
+ "sizeBytes": 206664,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.63.\n\nThe clean voice is back. A defect in the bypass arrival check made the app play every sentence on its own audio track once a single check failed, and that track has a converter in it that the normal path does not. The check now judges the two things Android reports about the speech itself, the route it names for accessibility speech and the communication device, and a failed check can only affect the sentence after the one that failed. The silent hold stream's route is still written in the log as information and decides nothing.\n\nNothing else changed. Not in this build: the missing speech on some fast swipes, and the audio-attributes change he suggested. One change per build, so it stays possible to say what fixed the voice.\n\nNot tested on the phone: this build. What only the phone can show: that the voice sounds as it did this morning.",
- "changelogHi": "वॉइस राउटर TTS 2.63।\n\nसाफ़ आवाज़ वापस आ गई है। बायपास के arrival check में एक गड़बड़ी थी जिसकी वजह से एक बार जाँच फेल होने पर ऐप हर वाक्य अपने ही ऑडियो ट्रैक पर बजाने लगता था, और उस ट्रैक में एक कनवर्टर है जो सामान्य रास्ते में नहीं है। अब जाँच वही दो बातें देखती है जो Android खुद बताता है: accessibility speech का रास्ता और communication device। एक फेल जाँच अब सिर्फ़ उसके अगले वाक्य पर असर करती है। ख़ामोश hold stream का रास्ता लॉग में जानकारी के तौर पर लिखा रहता है, फैसला नहीं करता।\n\nऔर कुछ नहीं बदला। इस बिल्ड में नहीं है: तेज़ स्वाइप पर कहीं-कहीं आवाज़ न आना, और audio attributes वाला उनका सुझाव। एक बिल्ड में एक बदलाव, ताकि यह बता सकें कि आवाज़ किससे ठीक हुई।\n\nफ़ोन पर परखा नहीं गया: यह बिल्ड। सिर्फ़ फ़ोन ही दिखा सकता है कि आवाज़ सुबह जैसी साफ़ है।",
- "publishedAt": "2026-12-26"
+ "changelogEn": "Voice Router TTS 2.64.\n\nA short message in Hindi, written in English letters, could be read out in a foreign language and in a voice you never chose. On 27 December one notification line was taken for Italian and read in an Italian voice. That is fixed: when a line shows words of a language you have an engine for, it stays in your language, and a genuinely foreign message is still read in its own language.\n\nThe speech log now names, for every sentence, the language, the engine and the voice that spoke it, so a wrong voice can be proved from one log instead of guessed at.\n\nNot tested on the phone: this build.",
+ "changelogHi": "वॉइस राउटर TTS 2.64।\n\nहिंदी में लिखा एक छोटा संदेश, अंग्रेज़ी अक्षरों में, किसी दूसरी भाषा और ऐसी आवाज़ में पढ़ा जा सकता था जो आपने चुनी नहीं थी। 27 दिसंबर को एक notification की पंक्ति इतालवी मान ली गई और इतालवी आवाज़ में पढ़ी गई। यह ठीक हो गया: जब किसी पंक्ति में उस भाषा के शब्द हों जिसका engine आपके पास है, तो वह आपकी भाषा में ही रहती है, और सचमुच विदेशी संदेश अपनी ही भाषा में पढ़ा जाता है।\n\nअब speech log हर वाक्य के लिए भाषा, engine और आवाज़ का नाम लिखता है, ताकि गलत आवाज़ एक ही log से साबित हो सके, अंदाज़े से नहीं।\n\nफ़ोन पर परखा नहीं गया: यह बिल्ड।",
+ "publishedAt": "2026-12-27"
 }

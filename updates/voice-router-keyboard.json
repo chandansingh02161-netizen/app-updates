@@ -1,0 +1,11 @@
+{
+ "versionCode": 4,
+ "versionName": "1.1.1",
+ "minVersionCode": 1,
+ "sizeBytes": 58117,
+ "sha256": "5a2292a80b1a62e2e2f513a9f8ee812a7d29219a468dff9fdec1f1f822064b11",
+ "certSha256": "3a9ef72522021853f10e0b762959e2a4b5fbb787639abc1c859bcfb7dceaac49",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/keyboard-v1.1.1/VoiceRouterKeyboard-1.1.1-c4be999.apk",
+ "publishedAt": "2026-12-29T09:47:00+05:30",
+ "changelogEn": "Voice Router Keyboard 1.1.1\n\nWhat changed since 1.0:\n\nSetting up is now done inside the app. The first screen has three steps: open Android's keyboard list to turn the keyboard on, open Android's own keyboard chooser to choose it, then allow the microphone. A line under them says what Android reports: whether it lists this keyboard, whether it is turned on, and whether it is the chosen one. Android does not let an app make itself the keyboard, so that last choice stays yours.\n\nLayouts are a list you turn on and off. The language key and a held space step only through the layouts you turned on, and the change is spoken.\n\nVoice typing now names both modes, Online and Offline, with the current one marked, instead of a single offline switch.\n\nSettings follow Gboard's groups: Languages, Preferences, Text correction, Voice typing, Updates, About.\n\nIn 1.1.1, the update check itself was fixed: it says plainly when no update has been published yet instead of showing an error name, and the downloaded file is checked against its size and its fingerprint before anything else happens, with a wrong file refused and deleted. When Android finishes or cancels an install, the app says so.\n\nStill not right: the two ABC layouts are experimental and get many words wrong. A dictionary-backed version is being built. The keyboard's speech, its microphone key position and its speed have not been tested on a phone by us."
+}

@@ -1,11 +1,11 @@
 {
- "versionCode": 13,
- "versionName": "1.9.1",
+ "versionCode": 20,
+ "versionName": "1.9.8",
  "minVersionCode": 1,
- "sizeBytes": 115572,
- "sha256": "eac2bc052ecb52d5244ed1fe44eced67fbfe461417afcba438ce7387cbf8b01c",
+ "sizeBytes": 877524,
+ "sha256": "e3abdfefa74f3a69f2905d4bf81c57456511c5cd8e36bd355db36e731bb5bd10",
  "certSha256": "3a9ef72522021853f10e0b762959e2a4b5fbb787639abc1c859bcfb7dceaac49",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/keyboard-v1.9.1/VoiceRouterKeyboard-1.9.1-signed.apk",
- "publishedAt": "2026-12-30T05:03:00+05:30",
- "changelogEn": "Voice Router Keyboard 1.9.1\n\nWhat is new since 1.9.\n\nThe log is one section now: the voice log and the crash report are both inside Log, and Share sends one file with both parts, each part named in the file. Clear deletes both and says so. The read-aloud button reads the file on disk, so it no longer calls a full log empty.\n\nNo pack sentence is spoken before a dictation while the language works online. The phone's lists said hi-IN had no online support and then dictated it perfectly, so in Online mode the keyboard now says nothing about packs.\n\nWhen the phone answers the pack check twice in one session, the second answer is dropped before any sentence is built, so one answer is spoken once.\n\nThe key rows are measured again when they come out at no height, instead of leaving the keyboard with rows of nothing after it is shown."
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/keyboard-v1.9.8/VoiceRouterKeyboard-1.9.8.apk",
+ "publishedAt": "2026-12-30T13:52:00+05:30",
+ "changelogEn": "Voice Router Keyboard 1.9.8\n\nWhat is new since 1.9.\n\nVoice typing can now run through Sarvam instead of the phone's own recogniser. The choice is in Settings, Voice typing, under Where dictation runs, and the phone's recogniser stays the default until you add a key.\n\nThe Sarvam key is entered once in Settings and kept on this phone only, encrypted with a key the phone's own keystore holds. It is not in the app: anyone who takes the app apart finds no key in it, because the key was never put there.\n\nSarvam is asked to write the language you speak in its own script and English words in Latin letters, and to keep every word rather than tidy it. The keyboard inserts what comes back the same way it inserts the recogniser's text.\n\nIf Sarvam does not answer or refuses the request, the phone's own recogniser takes over the same press and says out loud that it has. With no key stored, Sarvam is not tried at all, and Settings says so. Typing is never blocked while a request is in flight.\n\nA line on that screen shows what dictation has cost today: how many dictations, how much audio was sent, and the money at Sarvam's own rate. A clip Sarvam could not finish is not billed and is not counted as audio.\n\nWhile you dictate, it says when it starts and sends the clip when you press the microphone again or when you have finished speaking. A pause of up to about three seconds does not end it, and a clip with nothing in it is never sent.\n\nA steady sound that never stops, like a fan, is dropped rather than sent and billed, and it says that it could not tell your voice from the room, then hands that press to the phone's own recogniser.\n\nA ten second test you can do yourself, and it is worth doing once: set the layout to Hindi, then say one English sentence. If the text comes back in Devanagari, the engine ignored the language request and the log will show the language that was sent. That is the trap this build can now see, and the log records both what was heard and what was written, so a missing word can be traced to the recognition or to the finishing step."
 }

@@ -1,12 +1,12 @@
 {
- "versionCode": 90,
- "versionName": "2.75",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.75/VoiceRouterTTS-2.75-c6744b67.apk",
- "sha256": "c6744b67896934e5c59cef0927dd390292730521444184e177fc35732f8c37df",
- "sizeBytes": 342131,
+ "versionCode": 91,
+ "versionName": "2.76",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.76/VoiceRouterTTS-2.76-88bd74b7.apk",
+ "sha256": "88bd74b7070eeff5b08032cd15c9f3eed7c72810fa051e3abdb6458d28b5ded7",
+ "sizeBytes": 344839,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.75.\n\n- A language this phone has no voice for can no longer win. If a piece of text is detected as a language you have no engine chosen for, it is read in the default voice for its script instead of being handed to a voice that cannot speak it.\n- Short foreign-looking words no longer claim a piece. Spanish, French, Italian, Portuguese, Dutch, Indonesian, Turkish and Polish need at least two matching words, or one word carrying an accent mark, before they can be chosen. One one-letter word is not evidence.\n- Romanised Hindi now reads in the Hindi voice by default. The \"Roman Hindi as Hindi voice\" choice is gone from Modes, because it is what the app does now rather than something to set. A piece written in Latin letters is read in Hindi when it holds two or more words from the Hindi word list; anything else whose language has no engine chosen is read in English.\n- The log now names languages instead of showing codes. It used to say \"detected: en x3, es\" and \"detected it, but no engine is installed for it, so this piece is read in en\". It now says \"detected: English x3, Spanish\" and \"detected Italian, but no engine is installed for it, so this piece is read in English\". This was a deliberate change, because those lines are what you read back to me.\n\nNot tested on the phone: this build.",
+ "changelogEn": "Voice Router TTS 2.76.\n\n- The speech now follows the level you set with TalkBack, whether TalkBack is running or not. When you turn TalkBack off with the shortcut, Android reports the accessibility volume as its maximum, and that maximum is your media volume, so the same speech used to come out loud. The app now remembers the level it saw while TalkBack was running and plays at that level when the reading is the platform's stand-in rather than your setting.\n- It only ever plays at or below your own level. It cannot make the speech louder than the level you set, and it is not applied at all when the reading is a real setting of yours, or when the level you set is full.\n- Because of that, with TalkBack off the router will not go louder than your TalkBack level however you move the volume keys. To make it louder, turn TalkBack on and raise its volume: that raises both.\n- The log says which level it used, in words, and says plainly when the speech is silent because the level it last saw was zero.\n- The log now records what the app that asked for speech requested, and prints it only when it changes, so a line you read is not repeating the same eleven words every time.\n\nNot tested on the phone: this build. Whether the level holds steady when you toggle TalkBack is yours to judge, and the log now carries the numbers to check it against.",
  "changelogHi": "",
  "publishedAt": "2026-12-31"
 }

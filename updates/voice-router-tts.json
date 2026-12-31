@@ -1,12 +1,12 @@
 {
- "versionCode": 88,
- "versionName": "2.73",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.73/VoiceRouterTTS-2.73-d3fa32de.apk",
- "sha256": "d3fa32deea7430f43588cbcb4158afa542a1da4e2981a6b3df75dcd24d0ea2d9",
- "sizeBytes": 335235,
+ "versionCode": 89,
+ "versionName": "2.74",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.74/VoiceRouterTTS-2.74-38e75c1e.apk",
+ "sha256": "38e75c1e19da8a546f64cbb94e70ea12cf07107f58a568d44fb05bad3f2e1ae8",
+ "sizeBytes": 341283,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.73.\n\n- The app no longer builds its backup-voice list before checking whether a backup could ever be needed. In almost every sentence that work was thrown away. What is spoken is exactly the same as before, for every language and every setting.\n- The log now measures two more things: how long that backup lookup takes, and the time from asking an engine for sound to the first audio coming back.\n- In the log summary, that second measurement is marked as overlapping the stages inside it, so it is not added on top of them.\n- About now carries the line naming the developer and maintainer.\n- Nothing about how speech is made, routed or played has changed.",
+ "changelogEn": "Voice Router TTS 2.74.\n\n- The backup-engine list is now built once per language and reused while the set of installed engines and your settings are unchanged. Before, it was rebuilt for every piece of every sentence, and almost all of that work was thrown away. What is spoken, which engine speaks, and the order engines are tried in are unchanged.\n- The log now says which engine spoke each piece, which it could not say before on the route where the engine plays the audio itself.\n- The log splits the wait into parts: building the backup list, waiting for an engine to become ready, asking the engine to start, and the engine itself.\n- A request that is slow says so on its own line and names the part that took the time.\n- Failures, fallbacks, cold engines and list rebuilds each get their own line with a reason in plain words, so nothing happens silently.\n- The summary ends with the slowest requests, including what was said, so a slow screen can be found from the log alone.\n- Every line now says what happened to the sound: sound started, or the engine started with sound not confirmed, or no sound came out. Those are three different things and the log no longer treats them as one.\n\nNothing about how speech is made, routed or played has changed in this build.",
  "changelogHi": "",
  "publishedAt": "2026-12-31"
 }

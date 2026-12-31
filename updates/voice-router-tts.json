@@ -1,12 +1,12 @@
 {
- "versionCode": 87,
- "versionName": "2.72",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.72/VoiceRouterTTS-2.72-1b567661.apk",
- "sha256": "1b5676614d3d59413ea31a63ffb00efd607431c75f6c9b1acf093c96309f670b",
- "sizeBytes": 334871,
+ "versionCode": 88,
+ "versionName": "2.73",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.73/VoiceRouterTTS-2.73-d3fa32de.apk",
+ "sha256": "d3fa32deea7430f43588cbcb4158afa542a1da4e2981a6b3df75dcd24d0ea2d9",
+ "sizeBytes": 335235,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.72. A follow-up to 2.70, from a full inspection of it.\n\n- Tabs are now at the bottom of the screen, with the full name on each tab button.\n- After you change tab, focus stays on the tab you touched, and that button says its name, its position and that it is selected.\n- On Modes, the page updates the moment you grant a permission or come back from Android's battery page. Before, it kept saying something was missing after you had fixed it.\n- The two buttons on the Text tab say what they do: Save keeps your rules, Discard throws away what you typed and puts the saved rules back. Before, Discard was described as saving.\n- Sentences that pointed at tabs by their old names now point at where the thing actually is.\n- Choosing Google TTS only when Google TTS is not installed now says so and leaves your setting alone, instead of choosing a mode that cannot speak.\n- The line you hear when the app opens is short enough to be heard straight away again, and it still names the app and, when something is wrong, the tab to open.\n- Modes now says once, not twice, that each sentence is checked on your phone and that no text leaves the device.\n- Nothing in how speech is made, routed or played has changed.",
+ "changelogEn": "Voice Router TTS 2.73.\n\n- The app no longer builds its backup-voice list before checking whether a backup could ever be needed. In almost every sentence that work was thrown away. What is spoken is exactly the same as before, for every language and every setting.\n- The log now measures two more things: how long that backup lookup takes, and the time from asking an engine for sound to the first audio coming back.\n- In the log summary, that second measurement is marked as overlapping the stages inside it, so it is not added on top of them.\n- About now carries the line naming the developer and maintainer.\n- Nothing about how speech is made, routed or played has changed.",
  "changelogHi": "",
  "publishedAt": "2026-12-31"
 }

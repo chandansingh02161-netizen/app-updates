@@ -1,12 +1,12 @@
 {
- "versionCode": 94,
- "versionName": "2.79",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.79/VoiceRouterTTS-2.79-629d1586.apk",
- "sha256": "629d1586a085e1661bccc726cc0d3eaad62e6b85c93c6442bc4d084b1d7564a0",
- "sizeBytes": 349995,
+ "versionCode": 95,
+ "versionName": "2.80",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.80/VoiceRouterTTS-2.80-c9ec5a81.apk",
+ "sha256": "c9ec5a81e42759b191cb9a5d10ecb53c52a09c5df6dca870a49351864a907caf",
+ "sizeBytes": 352611,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.79.\n\n- The status line no longer sticks on \"Please wait while scanning\". That sentence is now said only while a scan is really running, so the result is what stays on the line and what TalkBack reads when you come back to it.\n- The result waits about a second before it is spoken, so it no longer cuts the sentence that says a scan has started.\n- Tapping scan again while a scan is still running starts a new scan instead of answering \"Already scanning\" when nothing is running, and an older result can never land on top of a newer scan.\n- A scan that fails says a short line and leaves the button working, instead of leaving the app saying it is still scanning.\n\nNot tested on the phone: this build. The wait before the result is an estimate; whether it feels right with TalkBack is yours to judge.",
+ "changelogEn": "Voice Router TTS 2.80.\n\n- Speech no longer stalls before it starts. The app rebuilt its list of engines before almost every piece, because it counted each request in its settings and then took its own counting for a change you made. That counting now lives apart from your settings, so the list is built once and reused. In the log you sent that was 1466 rebuilds and about 114 seconds of list building; with this build, a run of requests does not rebuild it at all.\n- If the connection to the engine you chose drops, the app reconnects it, puts your voice back and tries once more, instead of falling back to another engine for the rest of the session.\n- When an engine cannot speak, the log now says which engine, which voice was sent and what the engine answered.\n- The Voices tab no longer claims Google TTS spoke when another engine did. It names the engine that failed and the engine that spoke instead.\n- The reason it gives is now true: it says the engine did not take the request, which usually means the connection was lost, instead of saying the engine refused.\n\nNot tested on the phone: this build. Whether your Hindi voice now speaks through the router is the thing to try.",
  "changelogHi": "",
- "publishedAt": "2027-01-01"
+ "publishedAt": "2027-01-02"
 }

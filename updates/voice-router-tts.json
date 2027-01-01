@@ -1,12 +1,12 @@
 {
- "versionCode": 93,
- "versionName": "2.78",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.78/VoiceRouterTTS-2.78-8938e847.apk",
- "sha256": "8938e847ecb139a37405fa1aa3456b6ad6f9813bf1877464529175c707a651d4",
- "sizeBytes": 348483,
+ "versionCode": 94,
+ "versionName": "2.79",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.79/VoiceRouterTTS-2.79-629d1586.apk",
+ "sha256": "629d1586a085e1661bccc726cc0d3eaad62e6b85c93c6442bc4d084b1d7564a0",
+ "sizeBytes": 349995,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.78.\n\n- If it is written in Roman letters, it is now read in the English voice. No guessing: a piece whose script is Latin goes to English, always. Before, a Roman song title could be sent to a Spanish, Dutch or Italian voice.\n- Hindi, Marathi and Nepali in Devanagari are read exactly as they were. Every other script is unchanged.\n- If no engine is set for English in this app, the piece takes the Latin script default, and the log says what will speak it.\n- The log now names the language everywhere it used to print a two letter code, and its labels read as sentences rather than as labels: \"the request is in Hindi, 84 characters\", \"NO AUDIO for the piece in Hindi, 11 characters\".\n- The notes on one request no longer overwrite each other. The sentence saying why a piece was read in its language used to be lost on the streaming route and when bypass was on; it survives now.\n- Where the app checks which engine you chose, it now says \"no engine is set for it in this app\" instead of \"installed\", because a voice can be installed on the phone while none is chosen here.\n- With Include spoken text off, the log no longer keeps your words in five more places. The switch now means what it says everywhere.\n\nNot tested on the phone: this build. Whether a Roman title sounds right in the English voice is yours to judge. The log now says, for every piece, which voice it went to and why.",
+ "changelogEn": "Voice Router TTS 2.79.\n\n- The status line no longer sticks on \"Please wait while scanning\". That sentence is now said only while a scan is really running, so the result is what stays on the line and what TalkBack reads when you come back to it.\n- The result waits about a second before it is spoken, so it no longer cuts the sentence that says a scan has started.\n- Tapping scan again while a scan is still running starts a new scan instead of answering \"Already scanning\" when nothing is running, and an older result can never land on top of a newer scan.\n- A scan that fails says a short line and leaves the button working, instead of leaving the app saying it is still scanning.\n\nNot tested on the phone: this build. The wait before the result is an estimate; whether it feels right with TalkBack is yours to judge.",
  "changelogHi": "",
  "publishedAt": "2027-01-01"
 }

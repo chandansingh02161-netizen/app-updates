@@ -1,12 +1,12 @@
 {
- "versionCode": 95,
- "versionName": "2.80",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.80/VoiceRouterTTS-2.80-c9ec5a81.apk",
- "sha256": "c9ec5a81e42759b191cb9a5d10ecb53c52a09c5df6dca870a49351864a907caf",
- "sizeBytes": 352611,
+ "versionCode": 96,
+ "versionName": "2.81",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.81/VoiceRouterTTS-2.81-48849af9.apk",
+ "sha256": "48849af93da8299f1dd398def506d7b299d452f4b00a63a5e37e08160591fadc",
+ "sizeBytes": 354159,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.80.\n\n- Speech no longer stalls before it starts. The app rebuilt its list of engines before almost every piece, because it counted each request in its settings and then took its own counting for a change you made. That counting now lives apart from your settings, so the list is built once and reused. In the log you sent that was 1466 rebuilds and about 114 seconds of list building; with this build, a run of requests does not rebuild it at all.\n- If the connection to the engine you chose drops, the app reconnects it, puts your voice back and tries once more, instead of falling back to another engine for the rest of the session.\n- When an engine cannot speak, the log now says which engine, which voice was sent and what the engine answered.\n- The Voices tab no longer claims Google TTS spoke when another engine did. It names the engine that failed and the engine that spoke instead.\n- The reason it gives is now true: it says the engine did not take the request, which usually means the connection was lost, instead of saying the engine refused.\n\nNot tested on the phone: this build. Whether your Hindi voice now speaks through the router is the thing to try.",
+ "changelogEn": "Voice Router TTS 2.81.\n\n- The delay fix in 2.80 did not hold on your phone, and this one does. The app was still rebuilding its list of engines before almost every piece, because it kept a note of the time it was last asked to speak in the same place as your settings, and took its own note for a change you made. That note now lives apart, and the list is rebuilt only when you change something it depends on: the engine or the voice for a language, the mode, or your own languages.\n- Where you have chosen a voice for a language, that voice is now the only voice offered for that engine. The app used to offer the engine's own voice for the same language beside yours, which is how two voices could take turns inside one message.\n- If the voice you chose is no longer in the engine's list, or is listed but not downloaded, the app falls back to the language rather than to another voice, and says so in one line in the log.\n- Every piece of a message is now in the log in the order it was spoken, with its language, its length, the engine and the voice that spoke it, and the voice the engine reports if that differs from the one asked for. If a piece still comes out in the wrong voice, the log will name it.\n\nNot tested on the phone: this build. Whether a mixed message now sounds right is yours to judge, and if it does not, the log now says which piece and which voice.",
  "changelogHi": "",
  "publishedAt": "2027-01-02"
 }

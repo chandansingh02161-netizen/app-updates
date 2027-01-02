@@ -1,12 +1,12 @@
 {
- "versionCode": 99,
- "versionName": "2.84",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.84/VoiceRouterTTS-2.84-79aa1b08.apk",
- "sha256": "79aa1b085f0c2564c0952a8b25b4e11a8c718641f62dd1f794b8692c6c6b123d",
- "sizeBytes": 355863,
+ "versionCode": 100,
+ "versionName": "2.85",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.85/VoiceRouterTTS-2.85-3fb405ee.apk",
+ "sha256": "3fb405eeab6d4c89fc5c6e6b74f445d66f9d3c74476530d71523f08c4a6fec12",
+ "sizeBytes": 356819,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.84.\n\n- How fast, how loud and how high or low are now one number each, said straight after what the control is for. Before, a slider said its value and then a range, and the range sounded like a second percentage, so it seemed to be counted twice.\n- The pitch slider now says Hindi's voice, so it cannot be confused with the loudness slider on the same page.\n- The minus and plus buttons say what they do in one clause, such as Turn Hindi speed down 10 percent, and the value is read on the row itself.\n- The three settings are saved for that language only, and that is now said once for all three instead of inside each one.\n- The support log now records the speed and pitch that were sent to the speech engine for every piece, so a question about speed can be answered from one log.\n\nNot tested on the phone: this build. The new sentences are yours to judge.\n",
+ "changelogEn": "Voice Router TTS 2.85.\n\n- The log now shows how long this app held up the phone's main thread. Every request carries the worst stall since the previous request, and the longest stall since the app was started, so a swipe that waits behind this app shows up as a number instead of a feeling.\n- The log now says who asked for each request, and says plainly when the phone does not tell us which app that was.\n- The app no longer gives back the phone speaker route unless it was the app that took it, so the route stops flapping on every request.\n\nThe speech itself is unchanged. This build does not claim to fix the heavy swiping. It is the instrument that will show where it comes from.\n\nNot tested on the phone: this build.\n",
  "changelogHi": "",
  "publishedAt": "2027-01-02"
 }

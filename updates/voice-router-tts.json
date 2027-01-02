@@ -1,12 +1,12 @@
 {
- "versionCode": 96,
- "versionName": "2.81",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.81/VoiceRouterTTS-2.81-48849af9.apk",
- "sha256": "48849af93da8299f1dd398def506d7b299d452f4b00a63a5e37e08160591fadc",
- "sizeBytes": 354159,
+ "versionCode": 97,
+ "versionName": "2.82",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.82/VoiceRouterTTS-2.82-9cc2a4fe.apk",
+ "sha256": "9cc2a4fef96db8d5fea018c403d30a5ec7b7f292ffe25160a3af57b007e9282b",
+ "sizeBytes": 355039,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.81.\n\n- The delay fix in 2.80 did not hold on your phone, and this one does. The app was still rebuilding its list of engines before almost every piece, because it kept a note of the time it was last asked to speak in the same place as your settings, and took its own note for a change you made. That note now lives apart, and the list is rebuilt only when you change something it depends on: the engine or the voice for a language, the mode, or your own languages.\n- Where you have chosen a voice for a language, that voice is now the only voice offered for that engine. The app used to offer the engine's own voice for the same language beside yours, which is how two voices could take turns inside one message.\n- If the voice you chose is no longer in the engine's list, or is listed but not downloaded, the app falls back to the language rather than to another voice, and says so in one line in the log.\n- Every piece of a message is now in the log in the order it was spoken, with its language, its length, the engine and the voice that spoke it, and the voice the engine reports if that differs from the one asked for. If a piece still comes out in the wrong voice, the log will name it.\n\nNot tested on the phone: this build. Whether a mixed message now sounds right is yours to judge, and if it does not, the log now says which piece and which voice.",
+ "changelogEn": "Voice Router TTS 2.82.\n\n- When you choose Default for a language, the app now leaves the voice to the engine instead of picking one for it. With eSpeak NG that mattered: the app was naming the engine's older Hindi voice, while leaving it unnamed lets the engine use the variant you installed. Nothing changes if you have named a voice for a language.\n- The app now reads back the voice the engine is really on, once for each message, and puts your voice back if something else has moved it. eSpeak NG is one service that other apps on the phone can also speak through, so it can be left on another voice between your messages. That check runs off the path between your swipe and the first sound, so it adds nothing to the time you wait.\n- If the engine will not give your voice back, the app speaks the piece anyway and the log says which voice it used, rather than substituting one silently.\n- The log now has one line for the engine's voice list when Default is in play, with each voice and its score and the one the app would have named. If the engine lists only one voice for a language, that line says so.\n- The log also has a new timing beside the others, voiceCheck, which is how long that read-back takes on your phone. If it is slow, the number will show it.\n\nNot tested on the phone: this build. Whether the pieces that still felt unfiltered now sound right is yours to judge, and if one does not, the log names the piece, the engine and the voice, and voiceCheck says what the read cost.\n",
  "changelogHi": "",
  "publishedAt": "2027-01-02"
 }

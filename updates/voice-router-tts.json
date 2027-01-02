@@ -1,12 +1,12 @@
 {
- "versionCode": 100,
- "versionName": "2.85",
- "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.85/VoiceRouterTTS-2.85-3fb405ee.apk",
- "sha256": "3fb405eeab6d4c89fc5c6e6b74f445d66f9d3c74476530d71523f08c4a6fec12",
- "sizeBytes": 356819,
+ "versionCode": 101,
+ "versionName": "2.86",
+ "apkUrl": "https://github.com/chandansingh02161-netizen/app-updates/releases/download/voice-router-v2.86/VoiceRouterTTS-2.86-ad938945.apk",
+ "sha256": "ad93894553457bd57f5eb148c2fd36b77277862da403d7101c3b06cae1c17de8",
+ "sizeBytes": 357495,
  "minVersionCode": 1,
  "certSha256": "c1d506e4f3fde2fa357c7a1405388d7141291c4f51207266e1ef2ead6d7ae0af",
- "changelogEn": "Voice Router TTS 2.85.\n\n- The log now shows how long this app held up the phone's main thread. Every request carries the worst stall since the previous request, and the longest stall since the app was started, so a swipe that waits behind this app shows up as a number instead of a feeling.\n- The log now says who asked for each request, and says plainly when the phone does not tell us which app that was.\n- The app no longer gives back the phone speaker route unless it was the app that took it, so the route stops flapping on every request.\n\nThe speech itself is unchanged. This build does not claim to fix the heavy swiping. It is the instrument that will show where it comes from.\n\nNot tested on the phone: this build.\n",
+ "changelogEn": "Voice Router TTS 2.86.\n\n- The log no longer rewrites the whole file for every line. Before, each line rebuilt the whole log and wrote it out again, which is megabytes of work several times a second while swiping, and worse the longer the text. This removes a stall rather than measuring one.\n- Every request now says which app asked for it, and says plainly when the phone does not tell us.\n- When this app held up the phone's main thread, the request line now says what the app was doing at the time, such as writing the log.\n\nThe speech itself is unchanged. Whether this fixes the heavy swiping is for the phone to say, not for us.\n\nNot tested on the phone: this build.\n",
  "changelogHi": "",
  "publishedAt": "2027-01-02"
 }
